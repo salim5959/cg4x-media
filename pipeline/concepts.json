@@ -5296,5 +5296,951 @@
     "voice": "Calculez votre prix sur cartegrise4x.fr. Paiement en quatre fois selon éligibilité. Un crédit vous engage et doit être remboursé."
    }
   ]
+ },
+ {
+  "id": "C126",
+  "category": "acquisition",
+  "title": "Metz ou Lyon ? 85 € d'écart",
+  "desc": "Pour une 5 CV en 2026 : 300 € de taxe régionale à Metz (Grand Est, 60 € le cheval) contre 215 € à Lyon (Auvergne-Rhône-Alpes, 43 € le cheval). Tarifs 2026, hors taxes fixes.",
+  "tags": [
+   "prixcartegrise",
+   "metz",
+   "lyon",
+   "chevalfiscal"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Metz ou Lyon : *85 € d'écart*",
+    "icon": "map",
+    "voice": "Metz ou Lyon ? Quatre-vingt-cinq euros d'écart pour la même cinq chevaux.",
+    "kicker": "5 CV en 2026"
+   },
+   {
+    "type": "versus",
+    "title": "Taxe régionale d'une *5 CV*",
+    "left": [
+     "Metz",
+     "5 × 60 € = 300 €"
+    ],
+    "right": [
+     "Lyon",
+     "5 × 43 € = 215 €"
+    ],
+    "voice": "Trois cents euros à Metz, deux cent quinze à Lyon."
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C127",
+  "category": "pedagogie",
+  "title": "Quiz : une 10 CV à Nantes ?",
+  "desc": "Quiz : combien de taxes pour une 10 CV à Nantes en 2026 ? Pays de la Loire : 51 € le cheval, donc 510 € de taxe régionale, plus 11 € de taxe fixe et 2,76 € d'acheminement : 523,76 € de taxes, hors frais de service.",
+  "tags": [
+   "quiz",
+   "nantes",
+   "prixcartegrise"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Quiz : une *10 CV* à Nantes ?",
+    "icon": "question",
+    "voice": "Quiz. Combien de taxes pour une dix chevaux à Nantes ?",
+    "kicker": "À vous de calculer"
+   },
+   {
+    "type": "point",
+    "title": "10 × *51 €*",
+    "text": "Pays de la Loire : 51 € le cheval, soit 510 €.",
+    "icon": "map",
+    "voice": "Dix fois cinquante et un euros : cinq cent dix euros.",
+    "n": "1"
+   },
+   {
+    "type": "point",
+    "title": "+ *13,76 €*",
+    "text": "Taxe fixe de 11 € et acheminement de 2,76 €.",
+    "icon": "doc",
+    "voice": "Plus treize euros soixante-seize de taxes fixes.",
+    "n": "2"
+   },
+   {
+    "type": "stat",
+    "value": "523,76 €",
+    "label": "De taxes, *hors frais de service*",
+    "icon": "euro",
+    "voice": "Réponse : cinq cent vingt-trois euros soixante-seize."
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C128",
+  "category": "conversion",
+  "title": "5 CV à Metz : 363,66 € tout compris",
+  "desc": "Exemple pour le changement de titulaire d'une 5 CV à Metz (Grand Est, 60 € le cheval en 2026) : 300 € de taxe régionale, 13,76 € de taxes fixes et 49,90 € de frais de service CarteGrise4x, soit 363,66 €.",
+  "tags": [
+   "prixcartegrise",
+   "metz",
+   "changementdetitulaire"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "5 CV à Metz : *363,66 €*",
+    "icon": "car",
+    "voice": "Une cinq chevaux à Metz : trois cent soixante-trois euros soixante-six, tout compris.",
+    "kicker": "Changement de titulaire"
+   },
+   {
+    "type": "list",
+    "title": "Le détail",
+    "items": [
+     "Taxe régionale : 300 €",
+     "Taxes fixes : 13,76 €",
+     "Frais de service : 49,90 €"
+    ],
+    "voice": "Trois cents euros de taxe régionale, treize euros soixante-seize de taxes fixes, quarante-neuf euros quatre-vingt-dix de frais de service."
+   },
+   {
+    "type": "stat",
+    "value": "363,66 €",
+    "label": "Tout compris, *tarifs 2026*",
+    "icon": "euro",
+    "voice": "Total : trois cent soixante-trois euros soixante-six."
+   },
+   {
+    "type": "cta",
+    "big": "Votre prix *tout compris*",
+    "sub": "Selon votre département et votre véhicule",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C129",
+  "category": "acquisition",
+  "title": "+3 chevaux = +180 € en Bretagne",
+  "desc": "En Bretagne, le cheval fiscal coûte 60 € en 2026 : 300 € de taxe régionale pour une 5 CV, 480 € pour une 8 CV. Trois chevaux de plus, 180 € de plus. Regardez la case P.6 avant d'acheter. Tarifs 2026, hors taxes fixes.",
+  "tags": [
+   "chevalfiscal",
+   "bretagne",
+   "prixcartegrise"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "+3 chevaux = *+180 €*",
+    "icon": "car",
+    "voice": "Trois chevaux de plus, cent quatre-vingts euros de plus.",
+    "kicker": "En Bretagne, 2026"
+   },
+   {
+    "type": "versus",
+    "title": "Taxe régionale en *Bretagne*",
+    "left": [
+     "5 CV",
+     "5 × 60 € = 300 €"
+    ],
+    "right": [
+     "8 CV",
+     "8 × 60 € = 480 €"
+    ],
+    "voice": "Trois cents euros pour une cinq chevaux, quatre cent quatre-vingts pour une huit chevaux."
+   },
+   {
+    "type": "point",
+    "title": "Regardez la case *P.6*",
+    "text": "La puissance fiscale figure à la case P.6 de la carte grise.",
+    "icon": "doc",
+    "voice": "Avant d'acheter, regardez la case P point six.",
+    "n": null
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C130",
+  "category": "pedagogie",
+  "title": "Achat pendant les fêtes : le délai continue",
+  "desc": "Voiture d'occasion achetée le 24 décembre ? Le délai d'un mois pour faire la carte grise court aussi pendant les fêtes : demande à faire avant le 24 janvier. Le coupon détachable de l'ancienne carte grise permet de circuler pendant ce mois.",
+  "tags": [
+   "voitureoccasion",
+   "delais",
+   "achatvoiture"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Achat à Noël : le délai *continue*",
+    "icon": "calendar",
+    "voice": "Vous achetez une voiture d'occasion pendant les fêtes ? Le délai continue de courir.",
+    "kicker": "Voiture d'occasion"
+   },
+   {
+    "type": "point",
+    "title": "Achat le *24 décembre*",
+    "text": "Carte grise à demander avant le 24 janvier : 1 mois à partir de la vente.",
+    "icon": "calendar",
+    "voice": "Achat le vingt-quatre décembre : carte grise à demander avant le vingt-quatre janvier.",
+    "n": null
+   },
+   {
+    "type": "point",
+    "title": "Le *coupon détachable*",
+    "text": "Il permet de circuler pendant ce mois.",
+    "icon": "key",
+    "voice": "Le coupon détachable de l'ancienne carte grise permet de circuler pendant ce mois.",
+    "n": null
+   },
+   {
+    "type": "cta",
+    "big": "Faites la démarche *en ligne*",
+    "sub": "Même pendant les fêtes",
+    "voice": "Faites la démarche en ligne sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C131",
+  "category": "conversion",
+  "title": "8 CV à Rennes : 553,66 € tout compris",
+  "desc": "Exemple pour le changement de titulaire d'une 8 CV à Rennes (Bretagne, 60 € le cheval en 2026) : 480 € de taxe régionale, 13,76 € de taxes fixes et 59,90 € de frais de service CarteGrise4x (tarif 8 à 10 CV), soit 553,66 €.",
+  "tags": [
+   "prixcartegrise",
+   "rennes",
+   "changementdetitulaire"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "8 CV à Rennes : *553,66 €*",
+    "icon": "car",
+    "voice": "Une huit chevaux à Rennes : cinq cent cinquante-trois euros soixante-six, tout compris.",
+    "kicker": "Changement de titulaire"
+   },
+   {
+    "type": "list",
+    "title": "Le détail",
+    "items": [
+     "Taxe régionale : 480 €",
+     "Taxes fixes : 13,76 €",
+     "Frais de service : 59,90 €"
+    ],
+    "voice": "Quatre cent quatre-vingts euros de taxe régionale, treize euros soixante-seize de taxes fixes, cinquante-neuf euros quatre-vingt-dix de frais de service."
+   },
+   {
+    "type": "stat",
+    "value": "553,66 €",
+    "label": "Tout compris, *tarifs 2026*",
+    "icon": "euro",
+    "voice": "Total : cinq cent cinquante-trois euros soixante-six."
+   },
+   {
+    "type": "cta",
+    "big": "Votre prix *tout compris*",
+    "sub": "Selon votre département et votre véhicule",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C132",
+  "category": "acquisition",
+  "title": "Bordeaux ou Toulouse ? 10,50 € d'écart",
+  "desc": "Pour une 7 CV en 2026 : 406 € de taxe régionale à Bordeaux (Nouvelle-Aquitaine, 58 € le cheval) contre 416,50 € à Toulouse (Occitanie, 59,50 € le cheval). Tarifs 2026, hors taxes fixes.",
+  "tags": [
+   "prixcartegrise",
+   "bordeaux",
+   "toulouse",
+   "chevalfiscal"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Bordeaux ou Toulouse : *10,50 €*",
+    "icon": "map",
+    "voice": "Bordeaux ou Toulouse ? Pour une sept chevaux, seulement dix euros cinquante d'écart.",
+    "kicker": "7 CV en 2026"
+   },
+   {
+    "type": "versus",
+    "title": "Taxe régionale d'une *7 CV*",
+    "left": [
+     "Bordeaux",
+     "7 × 58 € = 406 €"
+    ],
+    "right": [
+     "Toulouse",
+     "7 × 59,50 € = 416,50 €"
+    ],
+    "voice": "Quatre cent six euros à Bordeaux, quatre cent seize euros cinquante à Toulouse."
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C133",
+  "category": "pedagogie",
+  "title": "Quiz : une 6 CV de 11 ans à Bordeaux ?",
+  "desc": "Quiz : une 6 CV de 11 ans à Bordeaux en 2026. Taxe régionale : 6 × 58 € = 348 €, réduite de 50 % au-delà de 10 ans, soit 174 €. Avec 13,76 € de taxes fixes : 187,76 € de taxes, hors frais de service.",
+  "tags": [
+   "quiz",
+   "bordeaux",
+   "voitureoccasion"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Quiz : une *6 CV de 11 ans* à Bordeaux ?",
+    "icon": "question",
+    "voice": "Quiz. Une six chevaux de onze ans à Bordeaux : combien de taxes ?",
+    "kicker": "À vous de calculer"
+   },
+   {
+    "type": "point",
+    "title": "6 × *58 €* = 348 €",
+    "text": "Nouvelle-Aquitaine : 58 € le cheval.",
+    "icon": "map",
+    "voice": "Six fois cinquante-huit euros : trois cent quarante-huit euros.",
+    "n": "1"
+   },
+   {
+    "type": "point",
+    "title": "*-50 %* après 10 ans",
+    "text": "La taxe régionale passe à 174 €.",
+    "icon": "calendar",
+    "voice": "Plus de dix ans : moins cinquante pour cent, soit cent soixante-quatorze euros.",
+    "n": "2"
+   },
+   {
+    "type": "stat",
+    "value": "187,76 €",
+    "label": "Avec les taxes fixes, *hors frais de service*",
+    "icon": "euro",
+    "voice": "Avec les taxes fixes : cent quatre-vingt-sept euros soixante-seize."
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C134",
+  "category": "conversion",
+  "title": "4 CV à Caen : 293,66 € tout compris",
+  "desc": "Exemple pour le changement de titulaire d'une 4 CV à Caen (Normandie, 60 € le cheval en 2026) : 240 € de taxe régionale, 13,76 € de taxes fixes et 39,90 € de frais de service CarteGrise4x (tarif 1 à 4 CV), soit 293,66 €.",
+  "tags": [
+   "prixcartegrise",
+   "caen",
+   "changementdetitulaire"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "4 CV à Caen : *293,66 €*",
+    "icon": "car",
+    "voice": "Une quatre chevaux à Caen : deux cent quatre-vingt-treize euros soixante-six, tout compris.",
+    "kicker": "Changement de titulaire"
+   },
+   {
+    "type": "list",
+    "title": "Le détail",
+    "items": [
+     "Taxe régionale : 240 €",
+     "Taxes fixes : 13,76 €",
+     "Frais de service : 39,90 €"
+    ],
+    "voice": "Deux cent quarante euros de taxe régionale, treize euros soixante-seize de taxes fixes, trente-neuf euros quatre-vingt-dix de frais de service."
+   },
+   {
+    "type": "stat",
+    "value": "293,66 €",
+    "label": "Tout compris, *tarifs 2026*",
+    "icon": "euro",
+    "voice": "Total : deux cent quatre-vingt-treize euros soixante-six."
+   },
+   {
+    "type": "cta",
+    "big": "Votre prix *tout compris*",
+    "sub": "Selon votre département et votre véhicule",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C135",
+  "category": "acquisition",
+  "title": "Caen ou Lille ? 68 € d'écart",
+  "desc": "Pour une 4 CV en 2026 : 240 € de taxe régionale à Caen (Normandie, 60 € le cheval) contre 172 € à Lille (Hauts-de-France, 43 € le cheval). Tarifs 2026, hors taxes fixes.",
+  "tags": [
+   "prixcartegrise",
+   "caen",
+   "lille",
+   "chevalfiscal"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Caen ou Lille : *68 € d'écart*",
+    "icon": "map",
+    "voice": "Caen ou Lille ? Soixante-huit euros d'écart pour la même quatre chevaux.",
+    "kicker": "4 CV en 2026"
+   },
+   {
+    "type": "versus",
+    "title": "Taxe régionale d'une *4 CV*",
+    "left": [
+     "Caen",
+     "4 × 60 € = 240 €"
+    ],
+    "right": [
+     "Lille",
+     "4 × 43 € = 172 €"
+    ],
+    "voice": "Deux cent quarante euros à Caen, cent soixante-douze à Lille."
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C136",
+  "category": "pedagogie",
+  "title": "Le classement 2026 pour une 8 CV",
+  "desc": "Taxe régionale d'une 8 CV en 2026 (hors taxes fixes, hors Île-de-France) : 344 € en Auvergne-Rhône-Alpes et Hauts-de-France, 408 € en Pays de la Loire, 424 € en Corse, 464 € en Nouvelle-Aquitaine, 476 € en Occitanie, 480 € dans 6 régions métropolitaines à 60 €.",
+  "tags": [
+   "classement",
+   "prixcartegrise",
+   "regions"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "8 CV : le *classement 2026*",
+    "icon": "map",
+    "voice": "Une huit chevaux : combien de taxe régionale selon la région ?",
+    "kicker": "Hors Île-de-France"
+   },
+   {
+    "type": "list",
+    "title": "Taxe régionale d'une *8 CV* (extrait)",
+    "items": [
+     "ARA, Hauts-de-France : 344 €",
+     "Pays de la Loire : 408 €",
+     "Corse : 424 €",
+     "Nouvelle-Aquitaine : 464 €",
+     "Régions à 60 € : 480 €"
+    ],
+    "voice": "Trois cent quarante-quatre euros au moins cher, quatre cent quatre-vingts euros dans six régions à soixante euros le cheval."
+   },
+   {
+    "type": "stat",
+    "value": "136 €",
+    "label": "D'écart entre le *premier* et le *dernier*",
+    "icon": "euro",
+    "voice": "Cent trente-six euros d'écart."
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C137",
+  "category": "conversion",
+  "title": "10 CV à Nantes : 583,66 €, en 1 ou 4 fois",
+  "desc": "Exemple pour le changement de titulaire d'une 10 CV à Nantes (Pays de la Loire, 51 € le cheval en 2026) : 510 € de taxe régionale, 13,76 € de taxes fixes et 59,90 € de frais de service CarteGrise4x, soit 583,66 €. Paiement en 1 fois, ou en 4 fois avec PayPal ou Klarna, selon éligibilité.",
+  "tags": [
+   "prixcartegrise",
+   "nantes",
+   "paiement4fois"
+  ],
+  "credit": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "10 CV à Nantes : *583,66 €*",
+    "icon": "car",
+    "voice": "Une dix chevaux à Nantes : cinq cent quatre-vingt-trois euros soixante-six, tout compris.",
+    "kicker": "Changement de titulaire"
+   },
+   {
+    "type": "list",
+    "title": "Le détail",
+    "items": [
+     "Taxe régionale : 510 €",
+     "Taxes fixes : 13,76 €",
+     "Frais de service : 59,90 €"
+    ],
+    "voice": "Cinq cent dix euros de taxe régionale, treize euros soixante-seize de taxes fixes, cinquante-neuf euros quatre-vingt-dix de frais de service."
+   },
+   {
+    "type": "point",
+    "title": "En *1 ou 4 fois*",
+    "text": "PayPal ou Klarna, selon éligibilité. Un crédit vous engage et doit être remboursé.",
+    "icon": "cards",
+    "voice": "Paiement en une fois, ou en quatre fois avec PayPal ou Klarna, selon éligibilité.",
+    "n": null
+   },
+   {
+    "type": "cta",
+    "big": "Payez en *1 ou 4 fois*",
+    "sub": "PayPal ou Klarna, selon éligibilité",
+    "voice": "Calculez votre prix sur cartegrise4x.fr. Paiement en quatre fois selon éligibilité. Un crédit vous engage et doit être remboursé."
+   }
+  ]
+ },
+ {
+  "id": "C138",
+  "category": "acquisition",
+  "title": "Reims ou Amiens ? 102 € d'écart",
+  "desc": "Pour une 6 CV en 2026 : 360 € de taxe régionale à Reims (Grand Est, 60 € le cheval) contre 258 € à Amiens (Hauts-de-France, 43 € le cheval). Tarifs 2026, hors taxes fixes.",
+  "tags": [
+   "prixcartegrise",
+   "reims",
+   "amiens",
+   "chevalfiscal"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Reims ou Amiens : *102 € d'écart*",
+    "icon": "map",
+    "voice": "Reims ou Amiens ? Cent deux euros d'écart pour la même six chevaux.",
+    "kicker": "6 CV en 2026"
+   },
+   {
+    "type": "versus",
+    "title": "Taxe régionale d'une *6 CV*",
+    "left": [
+     "Reims",
+     "6 × 60 € = 360 €"
+    ],
+    "right": [
+     "Amiens",
+     "6 × 43 € = 258 €"
+    ],
+    "voice": "Trois cent soixante euros à Reims, deux cent cinquante-huit à Amiens."
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C139",
+  "category": "pedagogie",
+  "title": "Quiz : une 5 CV en Corse ?",
+  "desc": "Quiz : combien de taxes pour une 5 CV en Corse en 2026 ? 5 × 53 € = 265 € de taxe régionale, plus 11 € de taxe fixe et 2,76 € d'acheminement : 278,76 € de taxes, hors frais de service.",
+  "tags": [
+   "quiz",
+   "corse",
+   "prixcartegrise"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Quiz : une *5 CV* en Corse ?",
+    "icon": "question",
+    "voice": "Quiz. Combien de taxes pour une cinq chevaux en Corse ?",
+    "kicker": "À vous de calculer"
+   },
+   {
+    "type": "point",
+    "title": "5 × *53 €*",
+    "text": "Corse : 53 € le cheval, soit 265 €.",
+    "icon": "map",
+    "voice": "Cinq fois cinquante-trois euros : deux cent soixante-cinq euros.",
+    "n": "1"
+   },
+   {
+    "type": "point",
+    "title": "+ *13,76 €*",
+    "text": "Taxe fixe de 11 € et acheminement de 2,76 €.",
+    "icon": "doc",
+    "voice": "Plus treize euros soixante-seize de taxes fixes.",
+    "n": "2"
+   },
+   {
+    "type": "stat",
+    "value": "278,76 €",
+    "label": "De taxes, *hors frais de service*",
+    "icon": "euro",
+    "voice": "Réponse : deux cent soixante-dix-huit euros soixante-seize."
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C140",
+  "category": "conversion",
+  "title": "6 CV à Reims : 423,66 € tout compris",
+  "desc": "Exemple pour le changement de titulaire d'une 6 CV à Reims (Grand Est, 60 € le cheval en 2026) : 360 € de taxe régionale, 13,76 € de taxes fixes et 49,90 € de frais de service CarteGrise4x, soit 423,66 €.",
+  "tags": [
+   "prixcartegrise",
+   "reims",
+   "changementdetitulaire"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "6 CV à Reims : *423,66 €*",
+    "icon": "car",
+    "voice": "Une six chevaux à Reims : quatre cent vingt-trois euros soixante-six, tout compris.",
+    "kicker": "Changement de titulaire"
+   },
+   {
+    "type": "list",
+    "title": "Le détail",
+    "items": [
+     "Taxe régionale : 360 €",
+     "Taxes fixes : 13,76 €",
+     "Frais de service : 49,90 €"
+    ],
+    "voice": "Trois cent soixante euros de taxe régionale, treize euros soixante-seize de taxes fixes, quarante-neuf euros quatre-vingt-dix de frais de service."
+   },
+   {
+    "type": "stat",
+    "value": "423,66 €",
+    "label": "Tout compris, *tarifs 2026*",
+    "icon": "euro",
+    "voice": "Total : quatre cent vingt-trois euros soixante-six."
+   },
+   {
+    "type": "cta",
+    "big": "Votre prix *tout compris*",
+    "sub": "Selon votre département et votre véhicule",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C141",
+  "category": "acquisition",
+  "title": "+5 chevaux = +215 € à Lyon",
+  "desc": "À Lyon (Auvergne-Rhône-Alpes), le cheval fiscal coûte 43 € en 2026 : 172 € de taxe régionale pour une 4 CV, 387 € pour une 9 CV. Cinq chevaux de plus, 215 € de plus. Tarifs 2026, hors taxes fixes.",
+  "tags": [
+   "chevalfiscal",
+   "lyon",
+   "prixcartegrise"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "+5 chevaux = *+215 €*",
+    "icon": "car",
+    "voice": "Cinq chevaux de plus, deux cent quinze euros de plus.",
+    "kicker": "À Lyon, 2026"
+   },
+   {
+    "type": "versus",
+    "title": "Taxe régionale à *Lyon*",
+    "left": [
+     "4 CV",
+     "4 × 43 € = 172 €"
+    ],
+    "right": [
+     "9 CV",
+     "9 × 43 € = 387 €"
+    ],
+    "voice": "Cent soixante-douze euros pour une quatre chevaux, trois cent quatre-vingt-sept pour une neuf chevaux."
+   },
+   {
+    "type": "point",
+    "title": "Regardez la case *P.6*",
+    "text": "La puissance fiscale figure à la case P.6 de la carte grise.",
+    "icon": "doc",
+    "voice": "Avant d'acheter, regardez la case P point six.",
+    "n": null
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C142",
+  "category": "pedagogie",
+  "title": "Un cheval de plus, combien ?",
+  "desc": "Combien coûte un cheval fiscal de plus sur la carte grise en 2026 ? 43 € en Auvergne-Rhône-Alpes et Hauts-de-France, 51 € en Pays de la Loire, 58 € en Nouvelle-Aquitaine, 59,50 € en Occitanie, 60 € en Bretagne, Normandie, Grand Est ou PACA.",
+  "tags": [
+   "chevalfiscal",
+   "prixcartegrise",
+   "regions"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Un cheval de plus : *combien ?*",
+    "icon": "question",
+    "voice": "Un cheval fiscal de plus sur la carte grise : combien ça coûte ?",
+    "kicker": "Tarifs 2026"
+   },
+   {
+    "type": "list",
+    "title": "*+1 CV* selon la région",
+    "items": [
+     "ARA et Hauts-de-France : +43 €",
+     "Pays de la Loire : +51 €",
+     "Nouvelle-Aquitaine : +58 €",
+     "Occitanie : +59,50 €",
+     "Bretagne, Normandie, Grand Est, PACA : +60 €"
+    ],
+    "voice": "De quarante-trois euros en Auvergne-Rhône-Alpes à soixante euros en Bretagne ou en Normandie."
+   },
+   {
+    "type": "point",
+    "title": "C'est la case *P.6*",
+    "text": "Le nombre de chevaux fiscaux figure à la case P.6.",
+    "icon": "doc",
+    "voice": "Le nombre de chevaux figure à la case P point six.",
+    "n": null
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C143",
+  "category": "conversion",
+  "title": "7 CV à Montpellier : 480,16 € tout compris",
+  "desc": "Exemple pour le changement de titulaire d'une 7 CV à Montpellier (Occitanie, 59,50 € le cheval en 2026) : 416,50 € de taxe régionale, 13,76 € de taxes fixes et 49,90 € de frais de service CarteGrise4x, soit 480,16 €.",
+  "tags": [
+   "prixcartegrise",
+   "montpellier",
+   "changementdetitulaire"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "7 CV à Montpellier : *480,16 €*",
+    "icon": "car",
+    "voice": "Une sept chevaux à Montpellier : quatre cent quatre-vingts euros seize, tout compris.",
+    "kicker": "Changement de titulaire"
+   },
+   {
+    "type": "list",
+    "title": "Le détail",
+    "items": [
+     "Taxe régionale : 416,50 €",
+     "Taxes fixes : 13,76 €",
+     "Frais de service : 49,90 €"
+    ],
+    "voice": "Quatre cent seize euros cinquante de taxe régionale, treize euros soixante-seize de taxes fixes, quarante-neuf euros quatre-vingt-dix de frais de service."
+   },
+   {
+    "type": "stat",
+    "value": "480,16 €",
+    "label": "Tout compris, *tarifs 2026*",
+    "icon": "euro",
+    "voice": "Total : quatre cent quatre-vingts euros seize."
+   },
+   {
+    "type": "cta",
+    "big": "Votre prix *tout compris*",
+    "sub": "Selon votre département et votre véhicule",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C144",
+  "category": "acquisition",
+  "title": "Mayotte ou Guyane ? 62,50 € d'écart",
+  "desc": "Pour une 5 CV en 2026 : 150 € de taxe régionale à Mayotte (30 € le cheval) contre 212,50 € en Guyane (42,50 € le cheval). Tarifs 2026, hors taxes fixes.",
+  "tags": [
+   "prixcartegrise",
+   "mayotte",
+   "guyane",
+   "outremer"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Mayotte ou Guyane : *62,50 €*",
+    "icon": "map",
+    "voice": "Mayotte ou Guyane ? Soixante-deux euros cinquante d'écart pour la même cinq chevaux.",
+    "kicker": "5 CV en 2026"
+   },
+   {
+    "type": "versus",
+    "title": "Taxe régionale d'une *5 CV*",
+    "left": [
+     "Guyane",
+     "5 × 42,50 € = 212,50 €"
+    ],
+    "right": [
+     "Mayotte",
+     "5 × 30 € = 150 €"
+    ],
+    "voice": "Deux cent douze euros cinquante en Guyane, cent cinquante à Mayotte."
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C145",
+  "category": "pedagogie",
+  "title": "Quiz : une 9 CV de 14 ans à Lille ?",
+  "desc": "Quiz : une 9 CV de 14 ans à Lille en 2026. Taxe régionale : 9 × 43 € = 387 €, réduite de 50 % au-delà de 10 ans, soit 193,50 €. Avec 13,76 € de taxes fixes : 207,26 € de taxes, hors frais de service.",
+  "tags": [
+   "quiz",
+   "lille",
+   "voitureoccasion"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Quiz : une *9 CV de 14 ans* à Lille ?",
+    "icon": "question",
+    "voice": "Quiz. Une neuf chevaux de quatorze ans à Lille : combien de taxes ?",
+    "kicker": "À vous de calculer"
+   },
+   {
+    "type": "point",
+    "title": "9 × *43 €* = 387 €",
+    "text": "Hauts-de-France : 43 € le cheval.",
+    "icon": "map",
+    "voice": "Neuf fois quarante-trois euros : trois cent quatre-vingt-sept euros.",
+    "n": "1"
+   },
+   {
+    "type": "point",
+    "title": "*-50 %* après 10 ans",
+    "text": "La taxe régionale passe à 193,50 €.",
+    "icon": "calendar",
+    "voice": "Plus de dix ans : moins cinquante pour cent, soit cent quatre-vingt-treize euros cinquante.",
+    "n": "2"
+   },
+   {
+    "type": "stat",
+    "value": "207,26 €",
+    "label": "Avec les taxes fixes, *hors frais de service*",
+    "icon": "euro",
+    "voice": "Avec les taxes fixes : deux cent sept euros vingt-six."
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C146",
+  "category": "conversion",
+  "title": "9 CV de 12 ans à Bordeaux : 334,66 €",
+  "desc": "Exemple pour le changement de titulaire d'une 9 CV de 12 ans à Bordeaux (Nouvelle-Aquitaine, 58 € le cheval en 2026) : 261 € de taxe régionale après la réduction de 50 %, 13,76 € de taxes fixes et 59,90 € de frais de service CarteGrise4x, soit 334,66 €.",
+  "tags": [
+   "prixcartegrise",
+   "bordeaux",
+   "voitureoccasion"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "9 CV de 12 ans à Bordeaux : *334,66 €*",
+    "icon": "car",
+    "voice": "Une neuf chevaux de douze ans à Bordeaux : trois cent trente-quatre euros soixante-six, tout compris.",
+    "kicker": "Changement de titulaire"
+   },
+   {
+    "type": "list",
+    "title": "Le détail",
+    "items": [
+     "Taxe régionale -50 % : 261 €",
+     "Taxes fixes : 13,76 €",
+     "Frais de service : 59,90 €"
+    ],
+    "voice": "Deux cent soixante et un euros de taxe régionale après réduction, treize euros soixante-seize de taxes fixes, cinquante-neuf euros quatre-vingt-dix de frais de service."
+   },
+   {
+    "type": "stat",
+    "value": "334,66 €",
+    "label": "Tout compris, *tarifs 2026*",
+    "icon": "euro",
+    "voice": "Total : trois cent trente-quatre euros soixante-six."
+   },
+   {
+    "type": "cta",
+    "big": "Votre prix avec *l'âge* du véhicule",
+    "sub": "Réduction appliquée automatiquement",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
  }
 ]
