@@ -1168,8 +1168,178 @@ add("C146", "conversion", "9 CV de 12 ans à Bordeaux : 334,66 €",
      S("334,66 €", "Tout compris, *tarifs 2026*", "euro", "Total : trois cent trente-quatre euros soixante-six."),
      CTA("Votre prix avec *l'âge* du véhicule", "Réduction appliquée automatiquement", "Calculez votre prix sur cartegrise4x.fr.")])
 
+# ======================= LOT DU 21/12/2026 : C147-C167 (publication du 22 au 28/12/2026) ===================
+# Inspiré du bilan du 15-20/12 : formats « tout compris » et « +X chevaux » en tête ; accroches chiffrées dès la 1re seconde.
+
+add("C147", "acquisition", "Paris ou Lyon ? 155,70 € d'écart",
+    "Pour une 6 CV en 2026 : 413,70 € de taxe régionale à Paris (Île-de-France, 68,95 € le cheval) contre 258 € à Lyon (Auvergne-Rhône-Alpes, 43 € le cheval). Tarifs 2026, hors taxes fixes.",
+    ["prixcartegrise", "paris", "lyon", "chevalfiscal"],
+    [H("Paris ou Lyon : *155,70 €*", "map", "Paris ou Lyon ? Cent cinquante-cinq euros soixante-dix d'écart pour la même six chevaux.", "6 CV en 2026"),
+     V("Taxe régionale d'une *6 CV*", ("Paris", "6 × 68,95 € = 413,70 €"), ("Lyon", "6 × 43 € = 258 €"), "Quatre cent treize euros soixante-dix à Paris, deux cent cinquante-huit à Lyon."),
+     CTA()])
+
+add("C148", "pedagogie", "Quiz : une 4 CV à Paris ?",
+    "Quiz : combien de taxes pour une 4 CV à Paris en 2026 ? Île-de-France : 68,95 € le cheval, donc 275,80 € de taxe régionale, plus 11 € de taxe fixe et 2,76 € d'acheminement : 289,56 € de taxes, hors frais de service.",
+    ["quiz", "paris", "prixcartegrise"],
+    [H("Quiz : une *4 CV* à Paris ?", "question", "Quiz. Une quatre chevaux à Paris : combien de taxes ?", "À vous de calculer"),
+     P("4 × *68,95 €*", "Île-de-France : 68,95 € le cheval, soit 275,80 €.", "map", "Quatre fois soixante-huit euros quatre-vingt-quinze : deux cent soixante-quinze euros quatre-vingts.", "1"),
+     P("+ *13,76 €*", "Taxe fixe de 11 € et acheminement de 2,76 €.", "doc", "Plus treize euros soixante-seize de taxes fixes.", "2"),
+     S("289,56 €", "De taxes, *hors frais de service*", "euro", "Réponse : deux cent quatre-vingt-neuf euros cinquante-six."),
+     CTA()])
+
+add("C149", "conversion", "6 CV à Paris : 477,36 € tout compris",
+    "Exemple pour le changement de titulaire d'une 6 CV à Paris (Île-de-France, 68,95 € le cheval en 2026) : 413,70 € de taxe régionale, 13,76 € de taxes fixes et 49,90 € de frais de service CarteGrise4x, soit 477,36 €.",
+    ["prixcartegrise", "paris", "changementdetitulaire"],
+    [H("6 CV à Paris : *477,36 €*", "car", "Une six chevaux à Paris : quatre cent soixante-dix-sept euros trente-six, tout compris.", "Changement de titulaire"),
+     L("Le détail", ["Taxe régionale : 413,70 €", "Taxes fixes : 13,76 €", "Frais de service : 49,90 €"], "Quatre cent treize euros soixante-dix de taxe régionale, treize euros soixante-seize de taxes fixes, quarante-neuf euros quatre-vingt-dix de frais de service."),
+     S("477,36 €", "Tout compris, *tarifs 2026*", "euro", "Total : quatre cent soixante-dix-sept euros trente-six."),
+     CTA("Votre prix *tout compris*", "Selon votre département et votre véhicule", "Calculez votre prix sur cartegrise4x.fr.")])
+
+add("C150", "acquisition", "Dijon ou Clermont-Ferrand ? 119 € d'écart",
+    "Pour une 7 CV en 2026 : 420 € de taxe régionale à Dijon (Bourgogne-Franche-Comté, 60 € le cheval) contre 301 € à Clermont-Ferrand (Auvergne-Rhône-Alpes, 43 € le cheval). Tarifs 2026, hors taxes fixes.",
+    ["prixcartegrise", "dijon", "clermontferrand", "chevalfiscal"],
+    [H("Dijon ou Clermont : *119 € d'écart*", "map", "Dijon ou Clermont-Ferrand ? Cent dix-neuf euros d'écart pour la même sept chevaux.", "7 CV en 2026"),
+     V("Taxe régionale d'une *7 CV*", ("Dijon", "7 × 60 € = 420 €"), ("Clermont-Ferrand", "7 × 43 € = 301 €"), "Quatre cent vingt euros à Dijon, trois cent un euros à Clermont-Ferrand."),
+     CTA()])
+
+add("C151", "pedagogie", "Quiz : une 7 CV de 15 ans à Rennes ?",
+    "Quiz : une 7 CV de 15 ans à Rennes en 2026. Taxe régionale : 7 × 60 € = 420 €, réduite de 50 % au-delà de 10 ans, soit 210 €. Avec 13,76 € de taxes fixes : 223,76 € de taxes, hors frais de service.",
+    ["quiz", "rennes", "voitureoccasion"],
+    [H("Quiz : une *7 CV de 15 ans* à Rennes ?", "question", "Quiz. Une sept chevaux de quinze ans à Rennes : combien de taxes ?", "À vous de calculer"),
+     P("7 × *60 €* = 420 €", "Bretagne : 60 € le cheval.", "map", "Sept fois soixante euros : quatre cent vingt euros.", "1"),
+     P("*-50 %* après 10 ans", "La taxe régionale passe à 210 €.", "calendar", "Plus de dix ans : moins cinquante pour cent, soit deux cent dix euros.", "2"),
+     S("223,76 €", "Avec les taxes fixes, *hors frais de service*", "euro", "Avec les taxes fixes : deux cent vingt-trois euros soixante-seize."),
+     CTA()])
+
+add("C152", "conversion", "4 CV à Angers : 257,66 € tout compris",
+    "Exemple pour le changement de titulaire d'une 4 CV à Angers (Pays de la Loire, 51 € le cheval en 2026) : 204 € de taxe régionale, 13,76 € de taxes fixes et 39,90 € de frais de service CarteGrise4x (tarif 1 à 4 CV), soit 257,66 €.",
+    ["prixcartegrise", "angers", "changementdetitulaire"],
+    [H("4 CV à Angers : *257,66 €*", "car", "Une quatre chevaux à Angers : deux cent cinquante-sept euros soixante-six, tout compris.", "Changement de titulaire"),
+     L("Le détail", ["Taxe régionale : 204 €", "Taxes fixes : 13,76 €", "Frais de service : 39,90 €"], "Deux cent quatre euros de taxe régionale, treize euros soixante-seize de taxes fixes, trente-neuf euros quatre-vingt-dix de frais de service."),
+     S("257,66 €", "Tout compris, *tarifs 2026*", "euro", "Total : deux cent cinquante-sept euros soixante-six."),
+     CTA("Votre prix *tout compris*", "Selon votre département et votre véhicule", "Calculez votre prix sur cartegrise4x.fr.")])
+
+add("C153", "acquisition", "+2 chevaux = +137,90 € à Paris",
+    "À Paris (Île-de-France), le cheval fiscal coûte 68,95 € en 2026 : 275,80 € de taxe régionale pour une 4 CV, 413,70 € pour une 6 CV. Deux chevaux de plus, 137,90 € de plus. Tarifs 2026, hors taxes fixes.",
+    ["chevalfiscal", "paris", "prixcartegrise"],
+    [H("+2 chevaux = *+137,90 €*", "car", "Deux chevaux de plus, cent trente-sept euros quatre-vingt-dix de plus.", "À Paris, 2026"),
+     V("Taxe régionale à *Paris*", ("4 CV", "4 × 68,95 € = 275,80 €"), ("6 CV", "6 × 68,95 € = 413,70 €"), "Deux cent soixante-quinze euros quatre-vingts pour une quatre chevaux, quatre cent treize euros soixante-dix pour une six chevaux."),
+     P("Regardez la case *P.6*", "La puissance fiscale figure à la case P.6 de la carte grise.", "doc", "Avant d'acheter, regardez la case P point six.", None),
+     CTA()])
+
+add("C154", "pedagogie", "Voiture offerte à Noël : la carte grise aussi",
+    "Une voiture offerte à Noël ? Un don se déclare comme une vente : le certificat de cession indique une cession à titre gratuit, et le nouveau propriétaire a 1 mois pour faire la carte grise à son nom. La taxe régionale est due comme pour un achat.",
+    ["voitureoccasion", "changementdetitulaire", "noel"],
+    [H("Voiture offerte ? *1 mois* aussi", "calendar", "Une voiture offerte à Noël ? La carte grise aussi a un délai.", "Don de véhicule"),
+     P("Cession *à titre gratuit*", "Le certificat de cession sert aussi pour un don.", "doc", "Un don se déclare avec le certificat de cession, en cochant la cession à titre gratuit.", "1"),
+     P("*1 mois* pour le nouveau titulaire", "Même délai que pour un achat, taxe régionale comprise.", "calendar", "Le nouveau propriétaire a un mois pour faire la carte grise, avec la même taxe régionale.", "2"),
+     CTA("Faites la démarche *en ligne*", "Même pendant les fêtes", "Faites la démarche en ligne sur cartegrise4x.fr.")])
+
+add("C155", "conversion", "8 CV à Lyon : 417,66 € tout compris",
+    "Exemple pour le changement de titulaire d'une 8 CV à Lyon (Auvergne-Rhône-Alpes, 43 € le cheval en 2026) : 344 € de taxe régionale, 13,76 € de taxes fixes et 59,90 € de frais de service CarteGrise4x (tarif 8 à 10 CV), soit 417,66 €.",
+    ["prixcartegrise", "lyon", "changementdetitulaire"],
+    [H("8 CV à Lyon : *417,66 €*", "car", "Une huit chevaux à Lyon : quatre cent dix-sept euros soixante-six, tout compris.", "Changement de titulaire"),
+     L("Le détail", ["Taxe régionale : 344 €", "Taxes fixes : 13,76 €", "Frais de service : 59,90 €"], "Trois cent quarante-quatre euros de taxe régionale, treize euros soixante-seize de taxes fixes, cinquante-neuf euros quatre-vingt-dix de frais de service."),
+     S("417,66 €", "Tout compris, *tarifs 2026*", "euro", "Total : quatre cent dix-sept euros soixante-six."),
+     CTA("Votre prix *tout compris*", "Selon votre département et votre véhicule", "Calculez votre prix sur cartegrise4x.fr.")])
+
+add("C156", "acquisition", "Angers ou Poitiers ? 28 € d'écart",
+    "Pour une 4 CV en 2026 : 204 € de taxe régionale à Angers (Pays de la Loire, 51 € le cheval) contre 232 € à Poitiers (Nouvelle-Aquitaine, 58 € le cheval). Tarifs 2026, hors taxes fixes.",
+    ["prixcartegrise", "angers", "poitiers", "chevalfiscal"],
+    [H("Angers ou Poitiers : *28 € d'écart*", "map", "Angers ou Poitiers ? Vingt-huit euros d'écart pour la même quatre chevaux.", "4 CV en 2026"),
+     V("Taxe régionale d'une *4 CV*", ("Poitiers", "4 × 58 € = 232 €"), ("Angers", "4 × 51 € = 204 €"), "Deux cent trente-deux euros à Poitiers, deux cent quatre à Angers."),
+     CTA()])
+
+add("C157", "pedagogie", "Quiz : une 3 CV à Ajaccio ?",
+    "Quiz : combien de taxes pour une 3 CV à Ajaccio en 2026 ? Corse : 53 € le cheval, donc 159 € de taxe régionale, plus 11 € de taxe fixe et 2,76 € d'acheminement : 172,76 € de taxes, hors frais de service.",
+    ["quiz", "ajaccio", "corse", "prixcartegrise"],
+    [H("Quiz : une *3 CV* à Ajaccio ?", "question", "Quiz. Une trois chevaux à Ajaccio : combien de taxes ?", "À vous de calculer"),
+     P("3 × *53 €*", "Corse : 53 € le cheval, soit 159 €.", "map", "Trois fois cinquante-trois euros : cent cinquante-neuf euros.", "1"),
+     P("+ *13,76 €*", "Taxe fixe de 11 € et acheminement de 2,76 €.", "doc", "Plus treize euros soixante-seize de taxes fixes.", "2"),
+     S("172,76 €", "De taxes, *hors frais de service*", "euro", "Réponse : cent soixante-douze euros soixante-seize."),
+     CTA()])
+
+add("C158", "conversion", "7 CV à Dijon : 483,66 € tout compris",
+    "Exemple pour le changement de titulaire d'une 7 CV à Dijon (Bourgogne-Franche-Comté, 60 € le cheval en 2026) : 420 € de taxe régionale, 13,76 € de taxes fixes et 49,90 € de frais de service CarteGrise4x, soit 483,66 €.",
+    ["prixcartegrise", "dijon", "changementdetitulaire"],
+    [H("7 CV à Dijon : *483,66 €*", "car", "Une sept chevaux à Dijon : quatre cent quatre-vingt-trois euros soixante-six, tout compris.", "Changement de titulaire"),
+     L("Le détail", ["Taxe régionale : 420 €", "Taxes fixes : 13,76 €", "Frais de service : 49,90 €"], "Quatre cent vingt euros de taxe régionale, treize euros soixante-seize de taxes fixes, quarante-neuf euros quatre-vingt-dix de frais de service."),
+     S("483,66 €", "Tout compris, *tarifs 2026*", "euro", "Total : quatre cent quatre-vingt-trois euros soixante-six."),
+     CTA("Votre prix *tout compris*", "Selon votre département et votre véhicule", "Calculez votre prix sur cartegrise4x.fr.")])
+
+add("C159", "acquisition", "La Réunion ou Paris ? 62,65 € d'écart",
+    "Pour une 7 CV en 2026 : 420 € de taxe régionale à La Réunion (60 € le cheval) contre 482,65 € à Paris (Île-de-France, 68,95 € le cheval). Tarifs 2026, hors taxes fixes.",
+    ["prixcartegrise", "lareunion", "paris", "chevalfiscal"],
+    [H("La Réunion ou Paris : *62,65 €*", "map", "La Réunion ou Paris ? Soixante-deux euros soixante-cinq d'écart pour la même sept chevaux.", "7 CV en 2026"),
+     V("Taxe régionale d'une *7 CV*", ("Paris", "7 × 68,95 € = 482,65 €"), ("La Réunion", "7 × 60 € = 420 €"), "Quatre cent quatre-vingt-deux euros soixante-cinq à Paris, quatre cent vingt euros à La Réunion."),
+     CTA()])
+
+add("C160", "pedagogie", "Chevaux moteur ou chevaux fiscaux ?",
+    "Les chevaux annoncés par le constructeur ne sont pas les chevaux fiscaux. La taxe régionale de la carte grise se calcule sur la puissance fiscale, inscrite à la case P.6 du certificat d'immatriculation.",
+    ["chevalfiscal", "prixcartegrise", "astuce"],
+    [H("110 ch, mais combien de *CV* ?", "question", "Votre voiture fait cent dix chevaux ? Ce n'est pas ce qui compte pour la carte grise.", "Bon à savoir"),
+     V("Deux puissances différentes", ("Chevaux moteur (ch)", "Puissance du moteur, annoncée par le constructeur"), ("Chevaux fiscaux (CV)", "Base du calcul de la taxe régionale"), "Les chevaux moteur mesurent la puissance du moteur. Les chevaux fiscaux servent au calcul de la taxe."),
+     P("Regardez la case *P.6*", "La puissance fiscale figure à la case P.6 de la carte grise.", "doc", "La puissance fiscale figure à la case P point six.", None),
+     CTA()])
+
+add("C161", "conversion", "5 CV à Poitiers : 353,66 € tout compris",
+    "Exemple pour le changement de titulaire d'une 5 CV à Poitiers (Nouvelle-Aquitaine, 58 € le cheval en 2026) : 290 € de taxe régionale, 13,76 € de taxes fixes et 49,90 € de frais de service CarteGrise4x, soit 353,66 €.",
+    ["prixcartegrise", "poitiers", "changementdetitulaire"],
+    [H("5 CV à Poitiers : *353,66 €*", "car", "Une cinq chevaux à Poitiers : trois cent cinquante-trois euros soixante-six, tout compris.", "Changement de titulaire"),
+     L("Le détail", ["Taxe régionale : 290 €", "Taxes fixes : 13,76 €", "Frais de service : 49,90 €"], "Deux cent quatre-vingt-dix euros de taxe régionale, treize euros soixante-seize de taxes fixes, quarante-neuf euros quatre-vingt-dix de frais de service."),
+     S("353,66 €", "Tout compris, *tarifs 2026*", "euro", "Total : trois cent cinquante-trois euros soixante-six."),
+     CTA("Votre prix *tout compris*", "Selon votre département et votre véhicule", "Calculez votre prix sur cartegrise4x.fr.")])
+
+add("C162", "acquisition", "Orléans ou Le Mans ? 81 € d'écart",
+    "Pour une 9 CV en 2026 : 540 € de taxe régionale à Orléans (Centre-Val de Loire, 60 € le cheval) contre 459 € au Mans (Pays de la Loire, 51 € le cheval). Tarifs 2026, hors taxes fixes.",
+    ["prixcartegrise", "orleans", "lemans", "chevalfiscal"],
+    [H("Orléans ou Le Mans : *81 € d'écart*", "map", "Orléans ou Le Mans ? Quatre-vingt-un euros d'écart pour la même neuf chevaux.", "9 CV en 2026"),
+     V("Taxe régionale d'une *9 CV*", ("Orléans", "9 × 60 € = 540 €"), ("Le Mans", "9 × 51 € = 459 €"), "Cinq cent quarante euros à Orléans, quatre cent cinquante-neuf au Mans."),
+     CTA()])
+
+add("C163", "pedagogie", "Quiz : une 6 CV en Martinique ?",
+    "Quiz : combien de taxes pour une 6 CV en Martinique en 2026 ? 6 × 53 € = 318 € de taxe régionale, plus 11 € de taxe fixe et 2,76 € d'acheminement : 331,76 € de taxes, hors frais de service.",
+    ["quiz", "martinique", "outremer", "prixcartegrise"],
+    [H("Quiz : une *6 CV* en Martinique ?", "question", "Quiz. Une six chevaux en Martinique : combien de taxes ?", "À vous de calculer"),
+     P("6 × *53 €*", "Martinique : 53 € le cheval, soit 318 €.", "map", "Six fois cinquante-trois euros : trois cent dix-huit euros.", "1"),
+     P("+ *13,76 €*", "Taxe fixe de 11 € et acheminement de 2,76 €.", "doc", "Plus treize euros soixante-seize de taxes fixes.", "2"),
+     S("331,76 €", "De taxes, *hors frais de service*", "euro", "Réponse : trois cent trente et un euros soixante-seize."),
+     CTA()])
+
+add("C164", "conversion", "9 CV à Orléans : 613,66 €, en 1 ou 4 fois",
+    "Exemple pour le changement de titulaire d'une 9 CV à Orléans (Centre-Val de Loire, 60 € le cheval en 2026) : 540 € de taxe régionale, 13,76 € de taxes fixes et 59,90 € de frais de service CarteGrise4x, soit 613,66 €. Paiement en 1 fois, ou en 4 fois avec PayPal ou Klarna, selon éligibilité.",
+    ["prixcartegrise", "orleans", "paiement4fois"],
+    [H("9 CV à Orléans : *613,66 €*", "car", "Une neuf chevaux à Orléans : six cent treize euros soixante-six, tout compris.", "Changement de titulaire"),
+     L("Le détail", ["Taxe régionale : 540 €", "Taxes fixes : 13,76 €", "Frais de service : 59,90 €"], "Cinq cent quarante euros de taxe régionale, treize euros soixante-seize de taxes fixes, cinquante-neuf euros quatre-vingt-dix de frais de service."),
+     P("En *1 ou 4 fois*", "PayPal ou Klarna, selon éligibilité. Un crédit vous engage et doit être remboursé.", "cards", "Paiement en une fois, ou en quatre fois avec PayPal ou Klarna, selon éligibilité."),
+     CREDIT_CTA()], credit=True)
+
+add("C165", "acquisition", "Le classement 2026 pour une 6 CV",
+    "Taxe régionale d'une 6 CV en 2026 (hors taxes fixes) : 180 € à Mayotte, 246 € en Guadeloupe, 258 € en Auvergne-Rhône-Alpes et Hauts-de-France, 306 € en Pays de la Loire, 348 € en Nouvelle-Aquitaine, 360 € en Bretagne ou en Normandie, 413,70 € en Île-de-France.",
+    ["prixcartegrise", "chevalfiscal", "regions"],
+    [H("6 CV : de *180 €* à *413,70 €*", "map", "Une six chevaux : de cent quatre-vingts à quatre cent treize euros soixante-dix de taxe régionale.", "Classement 2026"),
+     L("Taxe régionale d'une *6 CV*", ["Mayotte : 180 €", "Auvergne-Rhône-Alpes, Hauts-de-France : 258 €", "Pays de la Loire : 306 €", "Bretagne, Normandie : 360 €", "Île-de-France : 413,70 €"], "Cent quatre-vingts euros à Mayotte, deux cent cinquante-huit en Auvergne-Rhône-Alpes, trois cent six en Pays de la Loire, trois cent soixante en Bretagne, quatre cent treize euros soixante-dix en Île-de-France."),
+     CTA()])
+
+add("C166", "pedagogie", "Quiz : une 10 CV de 11 ans à Marseille ?",
+    "Quiz : une 10 CV de 11 ans à Marseille en 2026. Taxe régionale : 10 × 60 € = 600 €, réduite de 50 % au-delà de 10 ans, soit 300 €. Avec 13,76 € de taxes fixes : 313,76 € de taxes, hors frais de service.",
+    ["quiz", "marseille", "voitureoccasion"],
+    [H("Quiz : une *10 CV de 11 ans* à Marseille ?", "question", "Quiz. Une dix chevaux de onze ans à Marseille : combien de taxes ?", "À vous de calculer"),
+     P("10 × *60 €* = 600 €", "PACA : 60 € le cheval.", "map", "Dix fois soixante euros : six cents euros.", "1"),
+     P("*-50 %* après 10 ans", "La taxe régionale passe à 300 €.", "calendar", "Plus de dix ans : moins cinquante pour cent, soit trois cents euros.", "2"),
+     S("313,76 €", "Avec les taxes fixes, *hors frais de service*", "euro", "Avec les taxes fixes : trois cent treize euros soixante-seize."),
+     CTA()])
+
+add("C167", "conversion", "7 CV de 11 ans à Marseille : 273,66 €",
+    "Exemple pour le changement de titulaire d'une 7 CV de 11 ans à Marseille (PACA, 60 € le cheval en 2026) : 210 € de taxe régionale après la réduction de 50 %, 13,76 € de taxes fixes et 49,90 € de frais de service CarteGrise4x, soit 273,66 €.",
+    ["prixcartegrise", "marseille", "voitureoccasion"],
+    [H("7 CV de 11 ans à Marseille : *273,66 €*", "car", "Une sept chevaux de onze ans à Marseille : deux cent soixante-treize euros soixante-six, tout compris.", "Changement de titulaire"),
+     L("Le détail", ["Taxe régionale -50 % : 210 €", "Taxes fixes : 13,76 €", "Frais de service : 49,90 €"], "Deux cent dix euros de taxe régionale après réduction, treize euros soixante-seize de taxes fixes, quarante-neuf euros quatre-vingt-dix de frais de service."),
+     S("273,66 €", "Tout compris, *tarifs 2026*", "euro", "Total : deux cent soixante-treize euros soixante-six."),
+     CTA("Votre prix avec *l'âge* du véhicule", "Réduction appliquée automatiquement", "Calculez votre prix sur cartegrise4x.fr.")])
+
 if __name__ == "__main__":
-    assert len(C) == 146, len(C)
-    assert len({c["id"] for c in C}) == 146
+    assert len(C) == 167, len(C)
+    assert len({c["id"] for c in C}) == 167
     json.dump(C, open("concepts.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     from collections import Counter; print(len(C), Counter(c["category"] for c in C))
