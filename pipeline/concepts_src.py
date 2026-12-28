@@ -1338,8 +1338,181 @@ add("C167", "conversion", "7 CV de 11 ans à Marseille : 273,66 €",
      S("273,66 €", "Tout compris, *tarifs 2026*", "euro", "Total : deux cent soixante-treize euros soixante-six."),
      CTA("Votre prix avec *l'âge* du véhicule", "Réduction appliquée automatiquement", "Calculez votre prix sur cartegrise4x.fr.")])
 
+# ======================= LOT DU 28/12/2026 (C168-C188, publication du 29/12/2026 au 04/01/2027) ==================
+# Du 29 au 31/12 : tarifs 2026. À partir du 01/01/2027 : aucun tarif régional ni montant de taxe (barèmes 2027 non vérifiés).
+add("C168", "acquisition", "Paris ou Bordeaux ? 65,70 € d'écart",
+    "Pour une 6 CV en 2026 : 413,70 € de taxe régionale à Paris (Île-de-France, 68,95 € le cheval) contre 348 € à Bordeaux (Nouvelle-Aquitaine, 58 € le cheval). Tarifs 2026, hors taxes fixes.",
+    ["prixcartegrise", "paris", "bordeaux", "chevalfiscal"],
+    [H("Paris ou Bordeaux ? *65,70 €* d'écart", "map", "Même six chevaux, Paris ou Bordeaux : soixante-cinq euros soixante-dix d'écart.", "6 CV en 2026"),
+     V("Taxe régionale d'une *6 CV*", ("Paris", "6 × 68,95 € = 413,70 €"), ("Bordeaux", "6 × 58 € = 348 €"), "À Paris, quatre cent treize euros soixante-dix. À Bordeaux, trois cent quarante-huit euros."),
+     P("Pourquoi ?", "Chaque région fixe le prix de son cheval fiscal.", "map", "Chaque région fixe le prix de son cheval fiscal.", None),
+     CTA()])
+
+add("C169", "pedagogie", "Quiz : une 5 CV à Paris ?",
+    "Quiz : combien de taxes pour une 5 CV à Paris en 2026 ? Île-de-France : 68,95 € le cheval, donc 344,75 € de taxe régionale, plus 11 € de taxe fixe et 2,76 € d'acheminement : 358,51 € de taxes, hors frais de service.",
+    ["quiz", "paris", "chevalfiscal"],
+    [H("Quiz : une *5 CV* à Paris ?", "question", "Quiz. Une cinq chevaux à Paris : combien de taxes ?", "À vous de calculer"),
+     P("5 × *68,95 €* = 344,75 €", "Île-de-France : 68,95 € le cheval en 2026.", "map", "Cinq fois soixante-huit euros quatre-vingt-quinze : trois cent quarante-quatre euros soixante-quinze.", "1"),
+     P("+ *13,76 €* de taxes fixes", "11 € de taxe fixe et 2,76 € d'acheminement.", "doc", "Plus onze euros de taxe fixe et deux euros soixante-seize d'acheminement.", "2"),
+     S("358,51 €", "De taxes, *hors frais de service*", "euro", "Réponse : trois cent cinquante-huit euros cinquante et un."),
+     CTA()])
+
+add("C170", "conversion", "5 CV à Paris : 408,41 € tout compris",
+    "Exemple pour le changement de titulaire d'une 5 CV à Paris (Île-de-France, 68,95 € le cheval en 2026) : 344,75 € de taxe régionale, 13,76 € de taxes fixes et 49,90 € de frais de service CarteGrise4x, soit 408,41 €.",
+    ["prixcartegrise", "paris", "changementdetitulaire"],
+    [H("5 CV à Paris : *408,41 €*", "car", "Une cinq chevaux à Paris : quatre cent huit euros quarante et un, tout compris.", "Changement de titulaire"),
+     L("Le détail", ["Taxe régionale : 344,75 €", "Taxes fixes : 13,76 €", "Frais de service : 49,90 €"], "Trois cent quarante-quatre euros soixante-quinze de taxe régionale, treize euros soixante-seize de taxes fixes, quarante-neuf euros quatre-vingt-dix de frais de service."),
+     S("408,41 €", "Tout compris, *tarifs 2026*", "euro", "Total : quatre cent huit euros quarante et un."),
+     CTA("Votre prix *exact* en ligne", "Selon votre département et votre véhicule", "Calculez votre prix sur cartegrise4x.fr.")])
+
+add("C171", "acquisition", "Toulouse ou Paris ? 66,15 € d'écart",
+    "Pour une 7 CV en 2026 : 416,50 € de taxe régionale à Toulouse (Occitanie, 59,50 € le cheval) contre 482,65 € à Paris (Île-de-France, 68,95 € le cheval). Tarifs 2026, hors taxes fixes.",
+    ["prixcartegrise", "toulouse", "paris", "chevalfiscal"],
+    [H("Toulouse ou Paris ? *66,15 €* d'écart", "map", "Même sept chevaux, Toulouse ou Paris : soixante-six euros quinze d'écart.", "7 CV en 2026"),
+     V("Taxe régionale d'une *7 CV*", ("Toulouse", "7 × 59,50 € = 416,50 €"), ("Paris", "7 × 68,95 € = 482,65 €"), "À Toulouse, quatre cent seize euros cinquante. À Paris, quatre cent quatre-vingt-deux euros soixante-cinq."),
+     CTA()])
+
+add("C172", "pedagogie", "Quiz : une 6 CV de 12 ans à Lyon ?",
+    "Quiz : une 6 CV de 12 ans à Lyon en 2026. Taxe régionale : 6 × 43 € = 258 €, réduite de 50 % au-delà de 10 ans, soit 129 €. Avec 13,76 € de taxes fixes : 142,76 € de taxes, hors frais de service.",
+    ["quiz", "lyon", "voitureoccasion"],
+    [H("Quiz : une *6 CV de 12 ans* à Lyon ?", "question", "Quiz. Une six chevaux de douze ans à Lyon : combien de taxes ?", "À vous de calculer"),
+     P("6 × *43 €* = 258 €", "Auvergne-Rhône-Alpes : 43 € le cheval.", "map", "Six fois quarante-trois euros : deux cent cinquante-huit euros.", "1"),
+     P("*-50 %* après 10 ans", "La taxe régionale passe à 129 €.", "calendar", "Plus de dix ans : moins cinquante pour cent, soit cent vingt-neuf euros.", "2"),
+     S("142,76 €", "Avec les taxes fixes, *hors frais de service*", "euro", "Avec les taxes fixes : cent quarante-deux euros soixante-seize."),
+     CTA()])
+
+add("C173", "conversion", "6 CV à Toulouse : 420,66 € tout compris",
+    "Exemple pour le changement de titulaire d'une 6 CV à Toulouse (Occitanie, 59,50 € le cheval en 2026) : 357 € de taxe régionale, 13,76 € de taxes fixes et 49,90 € de frais de service CarteGrise4x, soit 420,66 €.",
+    ["prixcartegrise", "toulouse", "changementdetitulaire"],
+    [H("6 CV à Toulouse : *420,66 €*", "car", "Une six chevaux à Toulouse : quatre cent vingt euros soixante-six, tout compris.", "Changement de titulaire"),
+     L("Le détail", ["Taxe régionale : 357 €", "Taxes fixes : 13,76 €", "Frais de service : 49,90 €"], "Trois cent cinquante-sept euros de taxe régionale, treize euros soixante-seize de taxes fixes, quarante-neuf euros quatre-vingt-dix de frais de service."),
+     S("420,66 €", "Tout compris, *tarifs 2026*", "euro", "Total : quatre cent vingt euros soixante-six."),
+     CTA()])
+
+add("C174", "acquisition", "Le classement 2026 pour une 7 CV",
+    "Taxe régionale d'une 7 CV en 2026 (hors taxes fixes) : 210 € à Mayotte, 287 € en Guadeloupe, 301 € en Auvergne-Rhône-Alpes et Hauts-de-France, 357 € en Pays de la Loire, 406 € en Nouvelle-Aquitaine, 420 € en Bretagne ou en Normandie, 482,65 € en Île-de-France.",
+    ["prixcartegrise", "chevalfiscal", "regions"],
+    [H("7 CV : de *210 €* à *482,65 €*", "map", "Une sept chevaux : de deux cent dix à quatre cent quatre-vingt-deux euros soixante-cinq de taxe régionale.", "Classement 2026"),
+     L("Taxe régionale d'une *7 CV*", ["Mayotte : 210 €", "Auvergne-Rhône-Alpes, Hauts-de-France : 301 €", "Pays de la Loire : 357 €", "Bretagne, Normandie : 420 €", "Île-de-France : 482,65 €"], "Deux cent dix euros à Mayotte, trois cent un en Auvergne-Rhône-Alpes, trois cent cinquante-sept en Pays de la Loire, quatre cent vingt en Bretagne, quatre cent quatre-vingt-deux euros soixante-cinq en Île-de-France."),
+     CTA()])
+
+add("C175", "pedagogie", "Quiz : une 7 CV à Paris ?",
+    "Quiz : combien de taxes pour une 7 CV à Paris en 2026 ? Île-de-France : 68,95 € le cheval, donc 482,65 € de taxe régionale, plus 11 € de taxe fixe et 2,76 € d'acheminement : 496,41 € de taxes, hors frais de service.",
+    ["quiz", "paris", "chevalfiscal"],
+    [H("Quiz : une *7 CV* à Paris ?", "question", "Quiz. Une sept chevaux à Paris : combien de taxes ?", "À vous de calculer"),
+     P("7 × *68,95 €* = 482,65 €", "Île-de-France : 68,95 € le cheval en 2026.", "map", "Sept fois soixante-huit euros quatre-vingt-quinze : quatre cent quatre-vingt-deux euros soixante-cinq.", "1"),
+     P("+ *13,76 €* de taxes fixes", "11 € de taxe fixe et 2,76 € d'acheminement.", "doc", "Plus treize euros soixante-seize de taxes fixes.", "2"),
+     S("496,41 €", "De taxes, *hors frais de service*", "euro", "Réponse : quatre cent quatre-vingt-seize euros quarante et un."),
+     CTA()])
+
+add("C176", "conversion", "10 CV à Lille : 503,66 €, en 1 ou 4 fois",
+    "Exemple pour le changement de titulaire d'une 10 CV à Lille (Hauts-de-France, 43 € le cheval en 2026) : 430 € de taxe régionale, 13,76 € de taxes fixes et 59,90 € de frais de service CarteGrise4x, soit 503,66 €. Paiement en 1 fois, ou en 4 fois avec PayPal ou Klarna, selon éligibilité.",
+    ["prixcartegrise", "lille", "paiement4fois"],
+    [H("10 CV à Lille : *503,66 €*", "car", "Une dix chevaux à Lille : cinq cent trois euros soixante-six, tout compris.", "Changement de titulaire"),
+     L("Le détail", ["Taxe régionale : 430 €", "Taxes fixes : 13,76 €", "Frais de service : 59,90 €"], "Quatre cent trente euros de taxe régionale, treize euros soixante-seize de taxes fixes, cinquante-neuf euros quatre-vingt-dix de frais de service."),
+     P("En *1 ou 4 fois*", "PayPal ou Klarna, selon éligibilité. Un crédit vous engage et doit être remboursé.", "cards", "Paiement en une fois, ou en quatre fois avec PayPal ou Klarna, selon éligibilité."),
+     CREDIT_CTA()], credit=True)
+
+add("C177", "acquisition", "Nouvelle année : le prix du cheval fiscal a-t-il changé ?",
+    "Chaque région vote le prix de son cheval fiscal et peut le modifier, notamment au 1er janvier. Un tarif relevé l'an dernier n'est peut-être plus le bon : avant d'acheter, calculez votre prix à la date de votre démarche.",
+    ["prixcartegrise", "chevalfiscal", "nouvelan"],
+    [H("Nouvelle année, *nouveau tarif* ?", "calendar", "Nouvelle année : le prix de votre carte grise a peut-être changé.", "Bon à savoir"),
+     P("Chaque région *vote* son tarif", "Le prix du cheval fiscal est fixé par le conseil régional.", "map", "Chaque région vote le prix de son cheval fiscal.", "1"),
+     P("Il peut changer au *1er janvier*", "Un tarif noté l'an dernier n'est peut-être plus le bon.", "warn", "Il peut changer, notamment au premier janvier.", "2"),
+     CTA("Votre prix *à jour*", "Calculé à la date de votre démarche", "Calculez votre prix sur cartegrise4x.fr.")])
+
+add("C178", "pedagogie", "kW, cm³ ou CV : lequel compte ?",
+    "Sur la carte grise, la case P.1 indique la cylindrée (cm³), la case P.2 la puissance en kW et la case P.6 la puissance fiscale (CV). Pour la taxe régionale, seule la case P.6 compte.",
+    ["chevalfiscal", "cartegrise", "astuceauto"],
+    [H("kW, cm³ ou CV : *lequel compte* ?", "question", "Kilowatts, centimètres cubes ou chevaux fiscaux : lequel compte pour la carte grise ?", "Lire sa carte grise"),
+     L("3 cases, *3 mesures*", ["P.1 : cylindrée (cm³)", "P.2 : puissance (kW)", "P.6 : puissance fiscale (CV)"], "Case P point un : la cylindrée. Case P point deux : la puissance en kilowatts. Case P point six : la puissance fiscale."),
+     P("Seule la *P.6* compte", "La taxe régionale se calcule sur les chevaux fiscaux.", "doc", "Pour la taxe régionale, seule la case P point six compte."),
+     CTA()])
+
+add("C179", "conversion", "Jour férié : le formulaire reste ouvert",
+    "Le 1er janvier est férié, mais le formulaire en ligne reste accessible. Remplissez votre demande quand vous voulez : dossier complet traité sous 12 h ouvrées.",
+    ["cartegriseenligne", "nouvelan", "changementdetitulaire"],
+    [H("Jour férié ? Le formulaire *reste ouvert*", "phone", "Jour férié ? Le formulaire en ligne reste ouvert.", "1er janvier"),
+     P("En ligne, *quand vous voulez*", "Pas de guichet, pas de rendez-vous.", "house", "Faites votre demande quand vous voulez, sans guichet ni rendez-vous.", None),
+     S("12 h", "Dossier complet traité sous *12 h ouvrées*", "clock", "Dossier complet traité sous douze heures ouvrées."),
+     CTA("Commencez *maintenant*", "Prix calculé selon votre département", "Commencez sur cartegrise4x.fr.")])
+
+add("C180", "acquisition", "Avant de vous déplacer : 3 infos à demander",
+    "Avant d'aller voir une voiture d'occasion, demandez au vendeur : la puissance fiscale (case P.6) pour estimer la carte grise, la date de 1re immatriculation (case B) et la date du dernier contrôle technique, qui doit avoir moins de 6 mois pour une vente.",
+    ["voitureoccasion", "achatvoiture", "astuce"],
+    [H("Avant de vous déplacer, *3 questions*", "phone", "Avant d'aller voir une voiture d'occasion, posez trois questions au vendeur.", "Voiture d'occasion"),
+     P("La *case P.6*", "La puissance fiscale, pour estimer la carte grise.", "doc", "Un : la puissance fiscale, case P point six, pour estimer la carte grise.", "1"),
+     P("La *case B*", "La date de 1re immatriculation.", "calendar", "Deux : la date de première immatriculation, case B.", "2"),
+     P("Le *contrôle technique*", "Moins de 6 mois pour une vente.", "check", "Trois : la date du contrôle technique, qui doit avoir moins de six mois.", "3"),
+     CTA()])
+
+add("C181", "pedagogie", "Quiz : vendue le 28/12, quelles dates limites ?",
+    "Quiz : une voiture vendue le 28 décembre 2026. Le vendeur a 15 jours pour déclarer la cession, soit jusqu'au 12 janvier 2027. L'acheteur a 1 mois pour faire la carte grise à son nom, soit jusqu'au 28 janvier 2027.",
+    ["quiz", "voitureoccasion", "delai"],
+    [H("Vendue le *28/12* : quelles dates limites ?", "question", "Quiz. Une voiture vendue le vingt-huit décembre : quelles dates limites ?", "À vous de trouver"),
+     P("Vendeur : *15 jours*", "Déclaration de cession avant le 12/01/2027.", "swap", "Le vendeur a quinze jours pour déclarer la cession : jusqu'au douze janvier.", "1"),
+     P("Acheteur : *1 mois*", "Carte grise à son nom avant le 28/01/2027.", "calendar", "L'acheteur a un mois pour la carte grise : jusqu'au vingt-huit janvier.", "2"),
+     CTA()])
+
+add("C182", "conversion", "Après les fêtes : payez en 1 ou 4 fois",
+    "Budget serré après les fêtes ? Réglez votre carte grise en 1 fois, ou en 4 fois avec PayPal ou Klarna, selon éligibilité. Le prix total est affiché avant de payer.",
+    ["paiement4fois", "budget", "cartegrise"],
+    [H("Après les fêtes, *étalez* la carte grise", "cards", "Budget serré après les fêtes ? Étalez le paiement de votre carte grise.", "Paiement"),
+     P("En *1 ou 4 fois*", "PayPal ou Klarna, selon éligibilité. Un crédit vous engage et doit être remboursé.", "cards", "Payez en une fois, ou en quatre fois avec PayPal ou Klarna, selon éligibilité.", None),
+     P("Le prix *affiché avant*", "Taxes et frais détaillés avant de payer.", "check", "Le prix total est affiché avant de payer."),
+     CREDIT_CTA()], credit=True)
+
+add("C183", "acquisition", "3 erreurs à éviter en achetant une occasion",
+    "Trois erreurs fréquentes à l'achat d'une voiture d'occasion : croire qu'on a 3 mois pour la carte grise (c'est 1 mois), repartir sans le code de cession, accepter un contrôle technique de plus de 6 mois.",
+    ["voitureoccasion", "achatvoiture", "erreurs"],
+    [H("Occasion : *3 erreurs* à éviter", "warn", "Vous achetez une occasion ? Évitez ces trois erreurs.", "Voiture d'occasion"),
+     P("Croire qu'on a *3 mois*", "C'est 1 mois pour la carte grise.", "calendar", "Un : croire qu'on a trois mois. C'est un mois.", "1"),
+     P("Oublier le *code de cession*", "Le vendeur le remet après sa déclaration.", "key", "Deux : repartir sans le code de cession.", "2"),
+     P("Un *CT trop vieux*", "Plus de 6 mois : il n'est plus valable pour vendre.", "cross", "Trois : accepter un contrôle technique de plus de six mois.", "3"),
+     CTA()])
+
+add("C184", "pedagogie", "Certificat de cession : à remplir à deux",
+    "Le certificat de cession se remplit à deux : le vendeur et l'acheteur le signent, avec la date et l'heure de la vente. Chacun garde un exemplaire : il sert de preuve en cas d'amende ou de litige.",
+    ["certificatdecession", "voitureoccasion", "vendresavoiture"],
+    [H("Certificat de cession : *à deux*", "swap", "Le certificat de cession se remplit à deux.", "Vente d'une voiture"),
+     ST("Les bons réflexes", ["Date et heure de la vente", "Signature du vendeur et de l'acheteur", "Un exemplaire chacun"], "La date et l'heure de la vente, les deux signatures, et un exemplaire pour chacun."),
+     P("Gardez le *vôtre*", "Il prouve la date de la vente.", "shield", "Gardez le vôtre : il prouve la date de la vente."),
+     CTA()])
+
+add("C185", "conversion", "Résolution 2027 : une carte grise à jour",
+    "Bonne résolution pour 2027 : une carte grise à jour. Après un achat d'occasion, vous avez 1 mois pour la mettre à votre nom. Après un déménagement, 1 mois pour changer l'adresse. Les deux démarches se font en ligne.",
+    ["cartegriseenligne", "changementdadresse", "nouvelan"],
+    [H("Résolution 2027 : une carte grise *à jour*", "check", "Bonne résolution pour deux mille vingt-sept : une carte grise à jour.", "Nouvelle année"),
+     L("2 démarches, *1 mois*", ["Achat d'occasion : 1 mois", "Déménagement : 1 mois"], "Achat d'occasion : un mois. Déménagement : un mois aussi."),
+     P("Tout se fait *en ligne*", "Sans vous déplacer.", "phone", "Les deux démarches se font en ligne."),
+     CTA()])
+
+add("C186", "acquisition", "Acheter la voiture d'un proche : mêmes règles",
+    "Vous rachetez la voiture d'un parent ou d'un ami ? La démarche est la même qu'avec un inconnu : certificat de cession signé, carte grise barrée, déclaration de cession par le vendeur sous 15 jours, carte grise à votre nom sous 1 mois.",
+    ["voitureoccasion", "famille", "changementdetitulaire"],
+    [H("La voiture d'un proche ? *Mêmes règles*", "swap", "Vous rachetez la voiture d'un proche ? Les règles sont les mêmes.", "Achat en famille"),
+     L("Ce qu'il faut", ["Certificat de cession signé", "Carte grise barrée", "Déclaration de cession : 15 jours", "Carte grise à votre nom : 1 mois"], "Certificat de cession signé, carte grise barrée, déclaration de cession sous quinze jours, et carte grise à votre nom sous un mois."),
+     CTA()])
+
+add("C187", "pedagogie", "Plaque, VIN, P.6 : 3 vérifications avant d'acheter",
+    "Avant d'acheter, comparez la carte grise et la voiture : la plaque (case A), le numéro VIN (case E), gravé aussi sur le véhicule, et la puissance fiscale (case P.6), qui sert au calcul de la taxe régionale.",
+    ["voitureoccasion", "vin", "achatvoiture"],
+    [H("Avant d'acheter, *3 vérifications*", "doc", "Avant d'acheter, comparez la carte grise et la voiture.", "Voiture d'occasion"),
+     P("Case A : la *plaque*", "Le même numéro que sur la voiture.", "plate", "Case A : la plaque, identique à celle de la voiture.", "1"),
+     P("Case E : le *VIN*", "Le même numéro que celui gravé sur le véhicule.", "key", "Case E : le numéro VIN, le même que celui gravé sur le véhicule.", "2"),
+     P("Case P.6 : les *CV*", "Elle sert au calcul de la taxe régionale.", "euro", "Case P point six : les chevaux fiscaux, pour le calcul de la taxe.", "3"),
+     CTA()])
+
+add("C188", "conversion", "Lundi : votre dossier traité sous 12 h ouvrées",
+    "Un achat d'occasion pendant les fêtes ? Faites la carte grise en ligne dès maintenant : dossier complet traité sous 12 h ouvrées, prix affiché avant de payer.",
+    ["changementdetitulaire", "cartegriseenligne", "voitureoccasion"],
+    [H("Achat pendant les fêtes ? *On s'en occupe*", "car", "Un achat d'occasion pendant les fêtes ? Faites la carte grise dès maintenant.", "Changement de titulaire"),
+     S("12 h", "Dossier complet traité sous *12 h ouvrées*", "clock", "Dossier complet traité sous douze heures ouvrées."),
+     P("Prix *affiché avant*", "Taxes et frais détaillés avant de payer.", "check", "Le prix est affiché avant de payer."),
+     CTA()])
+
 if __name__ == "__main__":
-    assert len(C) == 167, len(C)
-    assert len({c["id"] for c in C}) == 167
+    assert len(C) == 188, len(C)
+    assert len({c["id"] for c in C}) == 188
     json.dump(C, open("concepts.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     from collections import Counter; print(len(C), Counter(c["category"] for c in C))

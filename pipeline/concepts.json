@@ -7186,5 +7186,955 @@
     "voice": "Calculez votre prix sur cartegrise4x.fr."
    }
   ]
+ },
+ {
+  "id": "C168",
+  "category": "acquisition",
+  "title": "Paris ou Bordeaux ? 65,70 € d'écart",
+  "desc": "Pour une 6 CV en 2026 : 413,70 € de taxe régionale à Paris (Île-de-France, 68,95 € le cheval) contre 348 € à Bordeaux (Nouvelle-Aquitaine, 58 € le cheval). Tarifs 2026, hors taxes fixes.",
+  "tags": [
+   "prixcartegrise",
+   "paris",
+   "bordeaux",
+   "chevalfiscal"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Paris ou Bordeaux ? *65,70 €* d'écart",
+    "icon": "map",
+    "voice": "Même six chevaux, Paris ou Bordeaux : soixante-cinq euros soixante-dix d'écart.",
+    "kicker": "6 CV en 2026"
+   },
+   {
+    "type": "versus",
+    "title": "Taxe régionale d'une *6 CV*",
+    "left": [
+     "Paris",
+     "6 × 68,95 € = 413,70 €"
+    ],
+    "right": [
+     "Bordeaux",
+     "6 × 58 € = 348 €"
+    ],
+    "voice": "À Paris, quatre cent treize euros soixante-dix. À Bordeaux, trois cent quarante-huit euros."
+   },
+   {
+    "type": "point",
+    "title": "Pourquoi ?",
+    "text": "Chaque région fixe le prix de son cheval fiscal.",
+    "icon": "map",
+    "voice": "Chaque région fixe le prix de son cheval fiscal.",
+    "n": null
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C169",
+  "category": "pedagogie",
+  "title": "Quiz : une 5 CV à Paris ?",
+  "desc": "Quiz : combien de taxes pour une 5 CV à Paris en 2026 ? Île-de-France : 68,95 € le cheval, donc 344,75 € de taxe régionale, plus 11 € de taxe fixe et 2,76 € d'acheminement : 358,51 € de taxes, hors frais de service.",
+  "tags": [
+   "quiz",
+   "paris",
+   "chevalfiscal"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Quiz : une *5 CV* à Paris ?",
+    "icon": "question",
+    "voice": "Quiz. Une cinq chevaux à Paris : combien de taxes ?",
+    "kicker": "À vous de calculer"
+   },
+   {
+    "type": "point",
+    "title": "5 × *68,95 €* = 344,75 €",
+    "text": "Île-de-France : 68,95 € le cheval en 2026.",
+    "icon": "map",
+    "voice": "Cinq fois soixante-huit euros quatre-vingt-quinze : trois cent quarante-quatre euros soixante-quinze.",
+    "n": "1"
+   },
+   {
+    "type": "point",
+    "title": "+ *13,76 €* de taxes fixes",
+    "text": "11 € de taxe fixe et 2,76 € d'acheminement.",
+    "icon": "doc",
+    "voice": "Plus onze euros de taxe fixe et deux euros soixante-seize d'acheminement.",
+    "n": "2"
+   },
+   {
+    "type": "stat",
+    "value": "358,51 €",
+    "label": "De taxes, *hors frais de service*",
+    "icon": "euro",
+    "voice": "Réponse : trois cent cinquante-huit euros cinquante et un."
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C170",
+  "category": "conversion",
+  "title": "5 CV à Paris : 408,41 € tout compris",
+  "desc": "Exemple pour le changement de titulaire d'une 5 CV à Paris (Île-de-France, 68,95 € le cheval en 2026) : 344,75 € de taxe régionale, 13,76 € de taxes fixes et 49,90 € de frais de service CarteGrise4x, soit 408,41 €.",
+  "tags": [
+   "prixcartegrise",
+   "paris",
+   "changementdetitulaire"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "5 CV à Paris : *408,41 €*",
+    "icon": "car",
+    "voice": "Une cinq chevaux à Paris : quatre cent huit euros quarante et un, tout compris.",
+    "kicker": "Changement de titulaire"
+   },
+   {
+    "type": "list",
+    "title": "Le détail",
+    "items": [
+     "Taxe régionale : 344,75 €",
+     "Taxes fixes : 13,76 €",
+     "Frais de service : 49,90 €"
+    ],
+    "voice": "Trois cent quarante-quatre euros soixante-quinze de taxe régionale, treize euros soixante-seize de taxes fixes, quarante-neuf euros quatre-vingt-dix de frais de service."
+   },
+   {
+    "type": "stat",
+    "value": "408,41 €",
+    "label": "Tout compris, *tarifs 2026*",
+    "icon": "euro",
+    "voice": "Total : quatre cent huit euros quarante et un."
+   },
+   {
+    "type": "cta",
+    "big": "Votre prix *exact* en ligne",
+    "sub": "Selon votre département et votre véhicule",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C171",
+  "category": "acquisition",
+  "title": "Toulouse ou Paris ? 66,15 € d'écart",
+  "desc": "Pour une 7 CV en 2026 : 416,50 € de taxe régionale à Toulouse (Occitanie, 59,50 € le cheval) contre 482,65 € à Paris (Île-de-France, 68,95 € le cheval). Tarifs 2026, hors taxes fixes.",
+  "tags": [
+   "prixcartegrise",
+   "toulouse",
+   "paris",
+   "chevalfiscal"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Toulouse ou Paris ? *66,15 €* d'écart",
+    "icon": "map",
+    "voice": "Même sept chevaux, Toulouse ou Paris : soixante-six euros quinze d'écart.",
+    "kicker": "7 CV en 2026"
+   },
+   {
+    "type": "versus",
+    "title": "Taxe régionale d'une *7 CV*",
+    "left": [
+     "Toulouse",
+     "7 × 59,50 € = 416,50 €"
+    ],
+    "right": [
+     "Paris",
+     "7 × 68,95 € = 482,65 €"
+    ],
+    "voice": "À Toulouse, quatre cent seize euros cinquante. À Paris, quatre cent quatre-vingt-deux euros soixante-cinq."
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C172",
+  "category": "pedagogie",
+  "title": "Quiz : une 6 CV de 12 ans à Lyon ?",
+  "desc": "Quiz : une 6 CV de 12 ans à Lyon en 2026. Taxe régionale : 6 × 43 € = 258 €, réduite de 50 % au-delà de 10 ans, soit 129 €. Avec 13,76 € de taxes fixes : 142,76 € de taxes, hors frais de service.",
+  "tags": [
+   "quiz",
+   "lyon",
+   "voitureoccasion"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Quiz : une *6 CV de 12 ans* à Lyon ?",
+    "icon": "question",
+    "voice": "Quiz. Une six chevaux de douze ans à Lyon : combien de taxes ?",
+    "kicker": "À vous de calculer"
+   },
+   {
+    "type": "point",
+    "title": "6 × *43 €* = 258 €",
+    "text": "Auvergne-Rhône-Alpes : 43 € le cheval.",
+    "icon": "map",
+    "voice": "Six fois quarante-trois euros : deux cent cinquante-huit euros.",
+    "n": "1"
+   },
+   {
+    "type": "point",
+    "title": "*-50 %* après 10 ans",
+    "text": "La taxe régionale passe à 129 €.",
+    "icon": "calendar",
+    "voice": "Plus de dix ans : moins cinquante pour cent, soit cent vingt-neuf euros.",
+    "n": "2"
+   },
+   {
+    "type": "stat",
+    "value": "142,76 €",
+    "label": "Avec les taxes fixes, *hors frais de service*",
+    "icon": "euro",
+    "voice": "Avec les taxes fixes : cent quarante-deux euros soixante-seize."
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C173",
+  "category": "conversion",
+  "title": "6 CV à Toulouse : 420,66 € tout compris",
+  "desc": "Exemple pour le changement de titulaire d'une 6 CV à Toulouse (Occitanie, 59,50 € le cheval en 2026) : 357 € de taxe régionale, 13,76 € de taxes fixes et 49,90 € de frais de service CarteGrise4x, soit 420,66 €.",
+  "tags": [
+   "prixcartegrise",
+   "toulouse",
+   "changementdetitulaire"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "6 CV à Toulouse : *420,66 €*",
+    "icon": "car",
+    "voice": "Une six chevaux à Toulouse : quatre cent vingt euros soixante-six, tout compris.",
+    "kicker": "Changement de titulaire"
+   },
+   {
+    "type": "list",
+    "title": "Le détail",
+    "items": [
+     "Taxe régionale : 357 €",
+     "Taxes fixes : 13,76 €",
+     "Frais de service : 49,90 €"
+    ],
+    "voice": "Trois cent cinquante-sept euros de taxe régionale, treize euros soixante-seize de taxes fixes, quarante-neuf euros quatre-vingt-dix de frais de service."
+   },
+   {
+    "type": "stat",
+    "value": "420,66 €",
+    "label": "Tout compris, *tarifs 2026*",
+    "icon": "euro",
+    "voice": "Total : quatre cent vingt euros soixante-six."
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C174",
+  "category": "acquisition",
+  "title": "Le classement 2026 pour une 7 CV",
+  "desc": "Taxe régionale d'une 7 CV en 2026 (hors taxes fixes) : 210 € à Mayotte, 287 € en Guadeloupe, 301 € en Auvergne-Rhône-Alpes et Hauts-de-France, 357 € en Pays de la Loire, 406 € en Nouvelle-Aquitaine, 420 € en Bretagne ou en Normandie, 482,65 € en Île-de-France.",
+  "tags": [
+   "prixcartegrise",
+   "chevalfiscal",
+   "regions"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "7 CV : de *210 €* à *482,65 €*",
+    "icon": "map",
+    "voice": "Une sept chevaux : de deux cent dix à quatre cent quatre-vingt-deux euros soixante-cinq de taxe régionale.",
+    "kicker": "Classement 2026"
+   },
+   {
+    "type": "list",
+    "title": "Taxe régionale d'une *7 CV*",
+    "items": [
+     "Mayotte : 210 €",
+     "Auvergne-Rhône-Alpes, Hauts-de-France : 301 €",
+     "Pays de la Loire : 357 €",
+     "Bretagne, Normandie : 420 €",
+     "Île-de-France : 482,65 €"
+    ],
+    "voice": "Deux cent dix euros à Mayotte, trois cent un en Auvergne-Rhône-Alpes, trois cent cinquante-sept en Pays de la Loire, quatre cent vingt en Bretagne, quatre cent quatre-vingt-deux euros soixante-cinq en Île-de-France."
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C175",
+  "category": "pedagogie",
+  "title": "Quiz : une 7 CV à Paris ?",
+  "desc": "Quiz : combien de taxes pour une 7 CV à Paris en 2026 ? Île-de-France : 68,95 € le cheval, donc 482,65 € de taxe régionale, plus 11 € de taxe fixe et 2,76 € d'acheminement : 496,41 € de taxes, hors frais de service.",
+  "tags": [
+   "quiz",
+   "paris",
+   "chevalfiscal"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Quiz : une *7 CV* à Paris ?",
+    "icon": "question",
+    "voice": "Quiz. Une sept chevaux à Paris : combien de taxes ?",
+    "kicker": "À vous de calculer"
+   },
+   {
+    "type": "point",
+    "title": "7 × *68,95 €* = 482,65 €",
+    "text": "Île-de-France : 68,95 € le cheval en 2026.",
+    "icon": "map",
+    "voice": "Sept fois soixante-huit euros quatre-vingt-quinze : quatre cent quatre-vingt-deux euros soixante-cinq.",
+    "n": "1"
+   },
+   {
+    "type": "point",
+    "title": "+ *13,76 €* de taxes fixes",
+    "text": "11 € de taxe fixe et 2,76 € d'acheminement.",
+    "icon": "doc",
+    "voice": "Plus treize euros soixante-seize de taxes fixes.",
+    "n": "2"
+   },
+   {
+    "type": "stat",
+    "value": "496,41 €",
+    "label": "De taxes, *hors frais de service*",
+    "icon": "euro",
+    "voice": "Réponse : quatre cent quatre-vingt-seize euros quarante et un."
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C176",
+  "category": "conversion",
+  "title": "10 CV à Lille : 503,66 €, en 1 ou 4 fois",
+  "desc": "Exemple pour le changement de titulaire d'une 10 CV à Lille (Hauts-de-France, 43 € le cheval en 2026) : 430 € de taxe régionale, 13,76 € de taxes fixes et 59,90 € de frais de service CarteGrise4x, soit 503,66 €. Paiement en 1 fois, ou en 4 fois avec PayPal ou Klarna, selon éligibilité.",
+  "tags": [
+   "prixcartegrise",
+   "lille",
+   "paiement4fois"
+  ],
+  "credit": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "10 CV à Lille : *503,66 €*",
+    "icon": "car",
+    "voice": "Une dix chevaux à Lille : cinq cent trois euros soixante-six, tout compris.",
+    "kicker": "Changement de titulaire"
+   },
+   {
+    "type": "list",
+    "title": "Le détail",
+    "items": [
+     "Taxe régionale : 430 €",
+     "Taxes fixes : 13,76 €",
+     "Frais de service : 59,90 €"
+    ],
+    "voice": "Quatre cent trente euros de taxe régionale, treize euros soixante-seize de taxes fixes, cinquante-neuf euros quatre-vingt-dix de frais de service."
+   },
+   {
+    "type": "point",
+    "title": "En *1 ou 4 fois*",
+    "text": "PayPal ou Klarna, selon éligibilité. Un crédit vous engage et doit être remboursé.",
+    "icon": "cards",
+    "voice": "Paiement en une fois, ou en quatre fois avec PayPal ou Klarna, selon éligibilité.",
+    "n": null
+   },
+   {
+    "type": "cta",
+    "big": "Payez en *1 ou 4 fois*",
+    "sub": "PayPal ou Klarna, selon éligibilité",
+    "voice": "Calculez votre prix sur cartegrise4x.fr. Paiement en quatre fois selon éligibilité. Un crédit vous engage et doit être remboursé."
+   }
+  ]
+ },
+ {
+  "id": "C177",
+  "category": "acquisition",
+  "title": "Nouvelle année : le prix du cheval fiscal a-t-il changé ?",
+  "desc": "Chaque région vote le prix de son cheval fiscal et peut le modifier, notamment au 1er janvier. Un tarif relevé l'an dernier n'est peut-être plus le bon : avant d'acheter, calculez votre prix à la date de votre démarche.",
+  "tags": [
+   "prixcartegrise",
+   "chevalfiscal",
+   "nouvelan"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Nouvelle année, *nouveau tarif* ?",
+    "icon": "calendar",
+    "voice": "Nouvelle année : le prix de votre carte grise a peut-être changé.",
+    "kicker": "Bon à savoir"
+   },
+   {
+    "type": "point",
+    "title": "Chaque région *vote* son tarif",
+    "text": "Le prix du cheval fiscal est fixé par le conseil régional.",
+    "icon": "map",
+    "voice": "Chaque région vote le prix de son cheval fiscal.",
+    "n": "1"
+   },
+   {
+    "type": "point",
+    "title": "Il peut changer au *1er janvier*",
+    "text": "Un tarif noté l'an dernier n'est peut-être plus le bon.",
+    "icon": "warn",
+    "voice": "Il peut changer, notamment au premier janvier.",
+    "n": "2"
+   },
+   {
+    "type": "cta",
+    "big": "Votre prix *à jour*",
+    "sub": "Calculé à la date de votre démarche",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C178",
+  "category": "pedagogie",
+  "title": "kW, cm³ ou CV : lequel compte ?",
+  "desc": "Sur la carte grise, la case P.1 indique la cylindrée (cm³), la case P.2 la puissance en kW et la case P.6 la puissance fiscale (CV). Pour la taxe régionale, seule la case P.6 compte.",
+  "tags": [
+   "chevalfiscal",
+   "cartegrise",
+   "astuceauto"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "kW, cm³ ou CV : *lequel compte* ?",
+    "icon": "question",
+    "voice": "Kilowatts, centimètres cubes ou chevaux fiscaux : lequel compte pour la carte grise ?",
+    "kicker": "Lire sa carte grise"
+   },
+   {
+    "type": "list",
+    "title": "3 cases, *3 mesures*",
+    "items": [
+     "P.1 : cylindrée (cm³)",
+     "P.2 : puissance (kW)",
+     "P.6 : puissance fiscale (CV)"
+    ],
+    "voice": "Case P point un : la cylindrée. Case P point deux : la puissance en kilowatts. Case P point six : la puissance fiscale."
+   },
+   {
+    "type": "point",
+    "title": "Seule la *P.6* compte",
+    "text": "La taxe régionale se calcule sur les chevaux fiscaux.",
+    "icon": "doc",
+    "voice": "Pour la taxe régionale, seule la case P point six compte.",
+    "n": null
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C179",
+  "category": "conversion",
+  "title": "Jour férié : le formulaire reste ouvert",
+  "desc": "Le 1er janvier est férié, mais le formulaire en ligne reste accessible. Remplissez votre demande quand vous voulez : dossier complet traité sous 12 h ouvrées.",
+  "tags": [
+   "cartegriseenligne",
+   "nouvelan",
+   "changementdetitulaire"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Jour férié ? Le formulaire *reste ouvert*",
+    "icon": "phone",
+    "voice": "Jour férié ? Le formulaire en ligne reste ouvert.",
+    "kicker": "1er janvier"
+   },
+   {
+    "type": "point",
+    "title": "En ligne, *quand vous voulez*",
+    "text": "Pas de guichet, pas de rendez-vous.",
+    "icon": "house",
+    "voice": "Faites votre demande quand vous voulez, sans guichet ni rendez-vous.",
+    "n": null
+   },
+   {
+    "type": "stat",
+    "value": "12 h",
+    "label": "Dossier complet traité sous *12 h ouvrées*",
+    "icon": "clock",
+    "voice": "Dossier complet traité sous douze heures ouvrées."
+   },
+   {
+    "type": "cta",
+    "big": "Commencez *maintenant*",
+    "sub": "Prix calculé selon votre département",
+    "voice": "Commencez sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C180",
+  "category": "acquisition",
+  "title": "Avant de vous déplacer : 3 infos à demander",
+  "desc": "Avant d'aller voir une voiture d'occasion, demandez au vendeur : la puissance fiscale (case P.6) pour estimer la carte grise, la date de 1re immatriculation (case B) et la date du dernier contrôle technique, qui doit avoir moins de 6 mois pour une vente.",
+  "tags": [
+   "voitureoccasion",
+   "achatvoiture",
+   "astuce"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Avant de vous déplacer, *3 questions*",
+    "icon": "phone",
+    "voice": "Avant d'aller voir une voiture d'occasion, posez trois questions au vendeur.",
+    "kicker": "Voiture d'occasion"
+   },
+   {
+    "type": "point",
+    "title": "La *case P.6*",
+    "text": "La puissance fiscale, pour estimer la carte grise.",
+    "icon": "doc",
+    "voice": "Un : la puissance fiscale, case P point six, pour estimer la carte grise.",
+    "n": "1"
+   },
+   {
+    "type": "point",
+    "title": "La *case B*",
+    "text": "La date de 1re immatriculation.",
+    "icon": "calendar",
+    "voice": "Deux : la date de première immatriculation, case B.",
+    "n": "2"
+   },
+   {
+    "type": "point",
+    "title": "Le *contrôle technique*",
+    "text": "Moins de 6 mois pour une vente.",
+    "icon": "check",
+    "voice": "Trois : la date du contrôle technique, qui doit avoir moins de six mois.",
+    "n": "3"
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C181",
+  "category": "pedagogie",
+  "title": "Quiz : vendue le 28/12, quelles dates limites ?",
+  "desc": "Quiz : une voiture vendue le 28 décembre 2026. Le vendeur a 15 jours pour déclarer la cession, soit jusqu'au 12 janvier 2027. L'acheteur a 1 mois pour faire la carte grise à son nom, soit jusqu'au 28 janvier 2027.",
+  "tags": [
+   "quiz",
+   "voitureoccasion",
+   "delai"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Vendue le *28/12* : quelles dates limites ?",
+    "icon": "question",
+    "voice": "Quiz. Une voiture vendue le vingt-huit décembre : quelles dates limites ?",
+    "kicker": "À vous de trouver"
+   },
+   {
+    "type": "point",
+    "title": "Vendeur : *15 jours*",
+    "text": "Déclaration de cession avant le 12/01/2027.",
+    "icon": "swap",
+    "voice": "Le vendeur a quinze jours pour déclarer la cession : jusqu'au douze janvier.",
+    "n": "1"
+   },
+   {
+    "type": "point",
+    "title": "Acheteur : *1 mois*",
+    "text": "Carte grise à son nom avant le 28/01/2027.",
+    "icon": "calendar",
+    "voice": "L'acheteur a un mois pour la carte grise : jusqu'au vingt-huit janvier.",
+    "n": "2"
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C182",
+  "category": "conversion",
+  "title": "Après les fêtes : payez en 1 ou 4 fois",
+  "desc": "Budget serré après les fêtes ? Réglez votre carte grise en 1 fois, ou en 4 fois avec PayPal ou Klarna, selon éligibilité. Le prix total est affiché avant de payer.",
+  "tags": [
+   "paiement4fois",
+   "budget",
+   "cartegrise"
+  ],
+  "credit": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Après les fêtes, *étalez* la carte grise",
+    "icon": "cards",
+    "voice": "Budget serré après les fêtes ? Étalez le paiement de votre carte grise.",
+    "kicker": "Paiement"
+   },
+   {
+    "type": "point",
+    "title": "En *1 ou 4 fois*",
+    "text": "PayPal ou Klarna, selon éligibilité. Un crédit vous engage et doit être remboursé.",
+    "icon": "cards",
+    "voice": "Payez en une fois, ou en quatre fois avec PayPal ou Klarna, selon éligibilité.",
+    "n": null
+   },
+   {
+    "type": "point",
+    "title": "Le prix *affiché avant*",
+    "text": "Taxes et frais détaillés avant de payer.",
+    "icon": "check",
+    "voice": "Le prix total est affiché avant de payer.",
+    "n": null
+   },
+   {
+    "type": "cta",
+    "big": "Payez en *1 ou 4 fois*",
+    "sub": "PayPal ou Klarna, selon éligibilité",
+    "voice": "Calculez votre prix sur cartegrise4x.fr. Paiement en quatre fois selon éligibilité. Un crédit vous engage et doit être remboursé."
+   }
+  ]
+ },
+ {
+  "id": "C183",
+  "category": "acquisition",
+  "title": "3 erreurs à éviter en achetant une occasion",
+  "desc": "Trois erreurs fréquentes à l'achat d'une voiture d'occasion : croire qu'on a 3 mois pour la carte grise (c'est 1 mois), repartir sans le code de cession, accepter un contrôle technique de plus de 6 mois.",
+  "tags": [
+   "voitureoccasion",
+   "achatvoiture",
+   "erreurs"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Occasion : *3 erreurs* à éviter",
+    "icon": "warn",
+    "voice": "Vous achetez une occasion ? Évitez ces trois erreurs.",
+    "kicker": "Voiture d'occasion"
+   },
+   {
+    "type": "point",
+    "title": "Croire qu'on a *3 mois*",
+    "text": "C'est 1 mois pour la carte grise.",
+    "icon": "calendar",
+    "voice": "Un : croire qu'on a trois mois. C'est un mois.",
+    "n": "1"
+   },
+   {
+    "type": "point",
+    "title": "Oublier le *code de cession*",
+    "text": "Le vendeur le remet après sa déclaration.",
+    "icon": "key",
+    "voice": "Deux : repartir sans le code de cession.",
+    "n": "2"
+   },
+   {
+    "type": "point",
+    "title": "Un *CT trop vieux*",
+    "text": "Plus de 6 mois : il n'est plus valable pour vendre.",
+    "icon": "cross",
+    "voice": "Trois : accepter un contrôle technique de plus de six mois.",
+    "n": "3"
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C184",
+  "category": "pedagogie",
+  "title": "Certificat de cession : à remplir à deux",
+  "desc": "Le certificat de cession se remplit à deux : le vendeur et l'acheteur le signent, avec la date et l'heure de la vente. Chacun garde un exemplaire : il sert de preuve en cas d'amende ou de litige.",
+  "tags": [
+   "certificatdecession",
+   "voitureoccasion",
+   "vendresavoiture"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Certificat de cession : *à deux*",
+    "icon": "swap",
+    "voice": "Le certificat de cession se remplit à deux.",
+    "kicker": "Vente d'une voiture"
+   },
+   {
+    "type": "steps",
+    "title": "Les bons réflexes",
+    "items": [
+     "Date et heure de la vente",
+     "Signature du vendeur et de l'acheteur",
+     "Un exemplaire chacun"
+    ],
+    "voice": "La date et l'heure de la vente, les deux signatures, et un exemplaire pour chacun."
+   },
+   {
+    "type": "point",
+    "title": "Gardez le *vôtre*",
+    "text": "Il prouve la date de la vente.",
+    "icon": "shield",
+    "voice": "Gardez le vôtre : il prouve la date de la vente.",
+    "n": null
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C185",
+  "category": "conversion",
+  "title": "Résolution 2027 : une carte grise à jour",
+  "desc": "Bonne résolution pour 2027 : une carte grise à jour. Après un achat d'occasion, vous avez 1 mois pour la mettre à votre nom. Après un déménagement, 1 mois pour changer l'adresse. Les deux démarches se font en ligne.",
+  "tags": [
+   "cartegriseenligne",
+   "changementdadresse",
+   "nouvelan"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Résolution 2027 : une carte grise *à jour*",
+    "icon": "check",
+    "voice": "Bonne résolution pour deux mille vingt-sept : une carte grise à jour.",
+    "kicker": "Nouvelle année"
+   },
+   {
+    "type": "list",
+    "title": "2 démarches, *1 mois*",
+    "items": [
+     "Achat d'occasion : 1 mois",
+     "Déménagement : 1 mois"
+    ],
+    "voice": "Achat d'occasion : un mois. Déménagement : un mois aussi."
+   },
+   {
+    "type": "point",
+    "title": "Tout se fait *en ligne*",
+    "text": "Sans vous déplacer.",
+    "icon": "phone",
+    "voice": "Les deux démarches se font en ligne.",
+    "n": null
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C186",
+  "category": "acquisition",
+  "title": "Acheter la voiture d'un proche : mêmes règles",
+  "desc": "Vous rachetez la voiture d'un parent ou d'un ami ? La démarche est la même qu'avec un inconnu : certificat de cession signé, carte grise barrée, déclaration de cession par le vendeur sous 15 jours, carte grise à votre nom sous 1 mois.",
+  "tags": [
+   "voitureoccasion",
+   "famille",
+   "changementdetitulaire"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "La voiture d'un proche ? *Mêmes règles*",
+    "icon": "swap",
+    "voice": "Vous rachetez la voiture d'un proche ? Les règles sont les mêmes.",
+    "kicker": "Achat en famille"
+   },
+   {
+    "type": "list",
+    "title": "Ce qu'il faut",
+    "items": [
+     "Certificat de cession signé",
+     "Carte grise barrée",
+     "Déclaration de cession : 15 jours",
+     "Carte grise à votre nom : 1 mois"
+    ],
+    "voice": "Certificat de cession signé, carte grise barrée, déclaration de cession sous quinze jours, et carte grise à votre nom sous un mois."
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C187",
+  "category": "pedagogie",
+  "title": "Plaque, VIN, P.6 : 3 vérifications avant d'acheter",
+  "desc": "Avant d'acheter, comparez la carte grise et la voiture : la plaque (case A), le numéro VIN (case E), gravé aussi sur le véhicule, et la puissance fiscale (case P.6), qui sert au calcul de la taxe régionale.",
+  "tags": [
+   "voitureoccasion",
+   "vin",
+   "achatvoiture"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Avant d'acheter, *3 vérifications*",
+    "icon": "doc",
+    "voice": "Avant d'acheter, comparez la carte grise et la voiture.",
+    "kicker": "Voiture d'occasion"
+   },
+   {
+    "type": "point",
+    "title": "Case A : la *plaque*",
+    "text": "Le même numéro que sur la voiture.",
+    "icon": "plate",
+    "voice": "Case A : la plaque, identique à celle de la voiture.",
+    "n": "1"
+   },
+   {
+    "type": "point",
+    "title": "Case E : le *VIN*",
+    "text": "Le même numéro que celui gravé sur le véhicule.",
+    "icon": "key",
+    "voice": "Case E : le numéro VIN, le même que celui gravé sur le véhicule.",
+    "n": "2"
+   },
+   {
+    "type": "point",
+    "title": "Case P.6 : les *CV*",
+    "text": "Elle sert au calcul de la taxe régionale.",
+    "icon": "euro",
+    "voice": "Case P point six : les chevaux fiscaux, pour le calcul de la taxe.",
+    "n": "3"
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
+ },
+ {
+  "id": "C188",
+  "category": "conversion",
+  "title": "Lundi : votre dossier traité sous 12 h ouvrées",
+  "desc": "Un achat d'occasion pendant les fêtes ? Faites la carte grise en ligne dès maintenant : dossier complet traité sous 12 h ouvrées, prix affiché avant de payer.",
+  "tags": [
+   "changementdetitulaire",
+   "cartegriseenligne",
+   "voitureoccasion"
+  ],
+  "credit": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "big": "Achat pendant les fêtes ? *On s'en occupe*",
+    "icon": "car",
+    "voice": "Un achat d'occasion pendant les fêtes ? Faites la carte grise dès maintenant.",
+    "kicker": "Changement de titulaire"
+   },
+   {
+    "type": "stat",
+    "value": "12 h",
+    "label": "Dossier complet traité sous *12 h ouvrées*",
+    "icon": "clock",
+    "voice": "Dossier complet traité sous douze heures ouvrées."
+   },
+   {
+    "type": "point",
+    "title": "Prix *affiché avant*",
+    "text": "Taxes et frais détaillés avant de payer.",
+    "icon": "check",
+    "voice": "Le prix est affiché avant de payer.",
+    "n": null
+   },
+   {
+    "type": "cta",
+    "big": "Calculez le prix de votre *carte grise*",
+    "sub": "Tarif de votre département, tout compris",
+    "voice": "Calculez votre prix sur cartegrise4x.fr."
+   }
+  ]
  }
 ]
